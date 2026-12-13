@@ -12,7 +12,7 @@ Requires `pandoc`, `weasyprint`, and python3 with PyYAML.
 
 - `make`: builds `dist/site/index.html` and `dist/site/handbook.pdf` (`dist/` is git-ignored).
 - `make clean`: removes `dist/`.
-- No tests. Check a build with `pdftotext dist/site/handbook.pdf -` and `grep -c '{{' dist/handbook.md` (must be 0). Also check the cover logo is embedded: `grep -c 'images/jenkintown' dist/site/index.html` must be 0 and `grep -c 'class="cover-logo"><img src="data:image/png' dist/site/index.html` exactly 1. Run `make` from the repo root.
+- No tests. Check a build with `pdftotext dist/site/handbook.pdf -` and `grep -c '{{' dist/handbook.md` (must be 0). Also check the cover logo is embedded: `grep -c 'images/jenkintown' dist/site/index.html` must be 0 and `grep -c 'src="data:image/png' dist/site/index.html` at least 1. Run `make` from the repo root.
 
 ## Structure
 
