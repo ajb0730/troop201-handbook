@@ -36,7 +36,7 @@ Bump `version` in `data.yml` (`year.revision`) and add a matching `## <version>`
 
 ## Images: exception to the global image rule
 
-The user's global rule forbids sending images off this computer. For this repository only, the user has approved exactly this: image files inside this repo (checked out under `~/src/ajb0730/troop201-handbook/`, including `images/`) may be viewed with Read, analyzed, edited and processed, including by subagents. Images anywhere else, including the original handbook and old copies in Dropbox, remain covered by the global rule and need per-instance approval. Do not upload images to any hosted service other than this repo's own GitHub Pages and Releases.
+The user's global rule forbids sending images off this computer. For this repository only, the user has approved exactly this: image files inside this repo (checked out under `~/src/ajb0730/troop201-handbook/`, including `images/`) may be viewed with Read, analyzed, edited and processed, including by subagents. Images anywhere else, including the original handbook and old copies in Dropbox, remain covered by the global rule and need per-instance approval. Committing images to this repo and pushing them to its GitHub remote is approved, as is publishing them via this repo's own GitHub Pages and Releases. Do not upload images to any other hosted service.
 
 ## Rules for this public repo
 
