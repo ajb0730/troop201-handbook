@@ -2,6 +2,10 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.5
+
+- Formatting: removed stray asterisks in the Scout Law and the Senior Patrol Leader description, and bolded the four aims of Scouting.
+
 ## 2026.4
 
 - History: corrected the Bob Gabage succession, "Chartered Organization Representative" and "Cubmaster" wording, and fixed "complement".
