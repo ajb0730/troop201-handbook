@@ -2,6 +2,10 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.12
+
+- History: the Bob Gabage Memorial Scout Award winners are now mentioned in the award paragraph instead of under their own heading.
+
 ## 2026.11
 
 - Prohibited items: added BB guns, airsoft guns, paintball guns, slingshots and similar projectile launchers.
