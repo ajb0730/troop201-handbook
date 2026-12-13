@@ -3,7 +3,6 @@
 Issues found in review of the 2026.0 Word handbook. The 2026.1 conversion fixed none of them except those listed in the changelog. Items marked (author) were highlighted in the Word file.
 
 ## Contradictions and errors
-- History: Scoutmaster succession says Bob Gabage served until April 2018 but Andrew Barnett took over in January 2018.
 - Required Forms numbering starts at "2." for the second item only.
 - PLC meets the fourth Wednesday, 7:00-8:30, the same slot as the troop meeting (author: highlighted).
 - Highlighted for verification (author): patrol leader elections in September and March; SPL election each January and speech requirement; "at least" two Assistant Senior Patrol Leaders.
