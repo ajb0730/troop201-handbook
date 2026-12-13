@@ -1,0 +1,76 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q pandoc fonts-liberation fonts-dejavu libpango-1.0-0 libpangoft2-1.0-0
+          pip install --quiet weasyprint pyyaml
+      - name: Build
+        run: make
+      - name: Sanity checks
+        run: |
+          test "$(grep -c '{{' dist/handbook.md)" = 0
+          test "$(pdfinfo dist/site/handbook.pdf | awk '/Pages/{print $2}')" -gt 10 || sudo apt-get install -y -q poppler-utils
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/site
+
+  # Release when data.yml's version has no tag yet. Gated by repository variable PUBLISH=true.
+  release:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.PUBLISH == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read version and check for existing tag
+        id: v
+        run: |
+          VER=$(python3 -c "import yaml;print(yaml.safe_load(open('data.yml'))['version'])" 2>/dev/null || pip install -q pyyaml && python3 -c "import yaml;print(yaml.safe_load(open('data.yml'))['version'])")
+          echo "version=$VER" >> "$GITHUB_OUTPUT"
+          if git ls-remote --exit-code --tags origin "refs/tags/v$VER" >/dev/null 2>&1; then
+            echo "new=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "new=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Download build
+        if: steps.v.outputs.new == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: site-artifact
+      - name: Unpack PDF
+        if: steps.v.outputs.new == 'true'
+        run: tar -xf site-artifact/artifact.tar -C site-artifact && ls site-artifact
+      - name: Tag and create GitHub Release
+        if: steps.v.outputs.new == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VER: ${{ steps.v.outputs.version }}
+        run: |
+          awk -v v="## $VER" '$0==v{f=1;next} /^## /{f=0} f' content/11-changelog.md > notes.md
+          gh release create "v$VER" site-artifact/handbook.pdf#"Troop-201-Handbook-$VER.pdf" \
+            --target "$GITHUB_SHA" --title "Handbook $VER" --notes-file notes.md
+      - name: Deploy to GitHub Pages
+        if: steps.v.outputs.new == 'true'
+        id: deploy
+        uses: actions/deploy-pages@v4
