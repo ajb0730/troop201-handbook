@@ -1,10 +1,10 @@
-<p align="center"><img src="images/jenkintown-scouting-logo.png" alt="Jenkintown Scouting logo" width="320"></p>
+<p align="center"><img src="images/jenkintown-scouting-logo-navy.png" alt="Jenkintown Scouting logo" width="320"></p>
 
 # Troop 201 Handbook
 
 Source for the *Handbook for Parents and Scouts* of ScoutsBSA Troop 201 (Jenkintown, PA).
 
-**Status:** converted to Markdown (version 2026.1). See [docs/design.md](docs/design.md) for design decisions and the [GitHub issues](../../issues) for outstanding content work.
+**Status:** converted to Markdown. See [docs/design.md](docs/design.md) for design decisions and the [GitHub issues](../../issues) for outstanding content work.
 
 Goal: plain-text (Markdown) source that builds to a PDF and to web HTML, published automatically.
 
