@@ -76,7 +76,7 @@ The role of the parent within Troop 201 is to be supportive of the Troop’s eff
 
 - **Assist.** Step up, when requested, in all Troop fund-raisers and other activities.
 
-- **Stay informed.** Be aware of the Troop program and annual calendar. Each week, the Scoutmaster will email the Troop (both parents and kids with email addresses) with an update on planned activities and other news.
+- **Stay informed.** Be aware of the Troop program and annual calendar. Each week, the Scoutmaster will email the Troop (both parents and kids with email addresses) with an update on planned activities and other news. This email list is called "Scouts This Week". [Sign up here](https://jenkintowntroop201.org/email-sign-up), and see [previous emails](https://us6.campaign-archive.com/home/?id=24fb168acd&u=a04420e4c78a11f9fe82469c2) in the archive.
 
   - **Scoutbook.** Troop 201 uses Scoutbook, an online service provided by Scouting America, to track our Scouts’ progress through the ranks. Each child will be signed up as part of their registration, and parents can follow their advancement online.
 
