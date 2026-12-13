@@ -8,7 +8,6 @@ Issues found in review of the 2026.0 Word handbook. The 2026.1 conversion fixed 
 - Highlighted for verification (author): patrol leader elections in September and March; SPL election each January and speech requirement; "at least" two Assistant Senior Patrol Leaders.
 - An "Advancement Chairman" is mentioned but not on the roster.
 - Junior Assistant Scoutmaster, Historian, Librarian, Quartermaster are mentioned but not defined; Chaplain Aide and Outdoor Ethics Guide are missing.
-- Appendices are listed and the driver form "is in this packet", but no forms are in the handbook.
 - Stale "Scouts BSA" section in TOC no longer applies (TOC is now generated).
 
 ## Verify against current Scouting America policy
@@ -28,5 +27,5 @@ Issues found in review of the 2026.0 Word handbook. The 2026.1 conversion fixed 
 
 ## Not yet in the repo
 - The BSA logo in the Code of Conduct header and the fleur-de-lis (the cover now uses the Jenkintown Scouting logo, `images/jenkintown-scouting-logo.png`); need a decision on using the BSA logo in a public repo.
-- Appendix forms (permission slip, medical form, driver insurance, survey, insignia guide).
+- A new Troop Resource Survey form (the old one is no longer used; the Troop would like a new version).
 - Venmo business profile (committee decision); the handle is the `venmo_url` variable in `data.yml`.

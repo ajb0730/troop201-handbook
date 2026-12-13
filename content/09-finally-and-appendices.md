@@ -4,19 +4,21 @@ You are joining a great organization that includes tens of thousands of adult le
 
 Thank you from the Troop Committee and Troop Leadership for joining Troop 201.
 
-## Appendices
+## Forms and Policies
 
-- Parent or Guardian Permission Form (sample)
+Current Troop forms and policies are posted at [https://jenkintowntroop201.org/documents](https://jenkintowntroop201.org/documents). The ones families use most are:
 
-- Uniform insignia guide (sample)
+- [Annual Health and Medical Record](https://jenkintowntroop201.org/ahmr) (have the doctor fill it out, and please return it)
 
-- Troop Resource Survey (please fill out and return)
+- [Emergency Health Form](https://jenkintowntroop201.org/s/Emergency-Medical-Form-Fillable.pdf), a shorter form for emergencies that does not replace the Annual Health and Medical Record
 
-- Code of Conduct (please fill out and return)
+- [Activity Consent Form](https://jenkintowntroop201.org/s/Activity-Consent-Form-and-Approval-by-Parents-or-Legal-Guardian.pdf), for each outing
 
-- Medical form (have doctor fill out and please return)
+- Code of Conduct (printed in this handbook; please sign and return)
 
-- Driver Insurance (please fill out and return)
+- [Cell Phone Policy](https://jenkintowntroop201.org/s/Cell-Phone-Policy.pdf) and [Respiratory Illnesses Policy](https://jenkintowntroop201.org/s/Respiratory-Illnesses-Policy.pdf)
+
+- [Where the patches go](https://filestore.scouting.org/filestore/pdf/33066/33066_Scouts_BSA_Insignia_WEB.pdf), the uniform insignia guide
 
 ## Helpful websites
 
