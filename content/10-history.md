@@ -1,10 +1,10 @@
 # Brief History of Troop 201
 
-Boy Scout Troop 201 was founded by Robert Gabage, Cub Master of Cub Scout Pack 210, as a potential answer to the on-going loss of boys from his Cub Pack to Scout Troops outside of Jenkintown Borough, and because a high percentage of cub scouts who entered the other Troops quit Scouting within one year of leaving the Cub Pack.
+Boy Scout Troop 201 was founded by Robert Gabage, Cubmaster of Cub Scout Pack 210, as a potential answer to the on-going loss of boys from his Cub Pack to Scout Troops outside of Jenkintown Borough, and because a high percentage of cub scouts who entered the other Troops quit Scouting within one year of leaving the Cub Pack.
 
 Mr. Gabage established his Troop at Immaculate Conception BVM Church. The Troop 201 was chartered by the Cradle of Liberty, BSA Council \[COLBSA\] in December of 2002. It was of interest that the Church had previously chartered a Boy Scout Troop twelve years earlier whose number was also 201.
 
-In addition to Scoutmaster Gabage, the Chapter Organizational Representative; the other dedicated leaders of the first Troop Committee were: Monsignor John Conahan, Institution Head; Kenneth Mullen, Committee Chair; William Brennen and Tom Klos, Committee Members; and Keith Gabage and Joseph Ermigotti, Assistant Scoutmasters.
+In addition to Scoutmaster Gabage, the Chartered Organization Representative; the other dedicated leaders of the first Troop Committee were: Monsignor John Conahan, Institution Head; Kenneth Mullen, Committee Chair; William Brennen and Tom Klos, Committee Members; and Keith Gabage and Joseph Ermigotti, Assistant Scoutmasters.
 
 The first contingent of five cub scouts (Robert G., Matthew G., Kevin K., Matthew M. and Robert M.) from Pack 210 joined at the first meeting of the Troop in February of 2003.
 
