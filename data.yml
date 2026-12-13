@@ -1,9 +1,9 @@
 # Facts that appear in several places. Edit here; content files reference them as {{key}}.
 # Bump on every release and add a matching entry at the top of content/11-changelog.md.
-version: "2026.1"
+version: "2026.2"
 
-scoutmaster: Jessica Barnett
-assistant_scoutmasters: Cristian Pardo, Joshua Jackson, Scott Migliori, Jennifer Migliori
+scoutmaster: Joshua Jackson
+assistant_scoutmasters: Cristian Pardo, Jessica Barnett, Scott Migliori, Jennifer Migliori
 chartered_org_rep: Christina Byler
 committee_chair: Andrew Barnett
 treasurer: Ursula Ramirez
