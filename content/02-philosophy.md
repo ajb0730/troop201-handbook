@@ -20,7 +20,7 @@ On my honor I will do my best to do my duty to God and my country and to obey th
 
 ### Scout Law
 
-A Scout is Trustworthy, Loyal*,* Helpful, Friendly, Courteous, Kind, Obedient, Cheerful, Thrifty, Brave, Clean and Reverent.
+A Scout is Trustworthy, Loyal, Helpful, Friendly, Courteous, Kind, Obedient, Cheerful, Thrifty, Brave, Clean and Reverent.
 
 ### Scout Motto
 
@@ -32,7 +32,7 @@ Do a Good Turn Daily.
 
 ## Aims of Scouting
 
-The Scouts BSA program has four specific objectives, commonly referred to as the "Aims of Scouting." They are character development, leadership development, citizenship training, and personal fitness.
+The Scouts BSA program has four specific objectives, commonly referred to as the "Aims of Scouting." They are **character development**, **leadership development**, **citizenship training**, and **personal fitness**.
 
 The methods by which the aims are achieved are listed next in random order, to emphasize the equal importance of each.
 
