@@ -2,7 +2,7 @@
 
 ## Medical forms
 
-All medical histories and medical treatment forms must be current and turned into the Scoutmaster before Scouts may go on an outing. Adults must also have Personal Health and Medical Record forms completed before they may go on certain outings. Prior to the Troop summer camp program, the Scouts and adults attending will be notified about having a current required Medical form completed. If the Scoutmaster does not have a current completed form prior to departure for summer camp, those individuals will not be able to attend. Forms can be obtained from the Scoutmaster or on-line from the Council web site [www.colbsa.org](http://www.colbsa.org).
+All medical histories and medical treatment forms must be current and turned into the Scoutmaster before Scouts may go on an outing. Adults must also have Personal Health and Medical Record forms completed before they may go on certain outings. Prior to the Troop summer camp program, the Scouts and adults attending will be notified about having a current required Medical form completed. If the Scoutmaster does not have a current completed form prior to departure for summer camp, those individuals will not be able to attend. Forms can be obtained from the Scoutmaster or on-line at [https://jenkintowntroop201.org/ahmr](https://jenkintowntroop201.org/ahmr), which links to the right places to find the forms.
 
 ***Special Needs***: The Scoutmaster should be notified in writing if a Scout has special medical needs, allergies, or medicines. Please do not just put this kind of information on the consent form. If there is a potentially life-threatening medical condition that your child has, please make a copy and personally hand it to the Scoutmaster. If in doubt, please ask.
 

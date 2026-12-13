@@ -24,13 +24,13 @@ The Troop takes responsibility to motivate Scouts to get to First Class. From th
 
 From First Class to Eagle, a Scout demonstrates leadership, performing service projects, earning merit badges and using the skills learned while achieving the rank of First Class. The next ranks are Star and Life. These ranks are harder to obtain than the earlier ranks, but they are also more interesting for the older Scouts. Upon completion of all the requirements for Star and Life the Scout will be eligible to work toward the Eagle rank.
 
-After completing the Life rank, Scouts will meet with one of the adult leaders in the troop where they will discuss ideas and suggestions for an Eagle Service Project. A “Life-to-Eagle” program is offered by Washington Districts’ Advancement Committee. The Eagle project must conform to special guidelines that have been outlined by ScoutsBSA. The Scoutmaster, troop Advancement Chairman, and a representative of the District Advancement Committee, as well as the benefiting organization, must approve the project in advance.
+After completing the Life rank, Scouts will meet with one of the adult leaders in the troop where they will discuss ideas and suggestions for an Eagle Service Project. A “Life-to-Eagle” program is offered by Washington Districts’ Advancement Committee. The Eagle project must conform to special guidelines that have been outlined by Scouting America. The Scoutmaster, troop Advancement Chairman, and a representative of the District Advancement Committee, as well as the benefiting organization, must approve the project in advance.
 
 When Scouts have reached the rank of First Class they are eligible for election by their peers into the Order of the Arrow (OA). The OA is Scouting's National Honor Society. It is a fellowship of honored Scouts and Scouters who promote scout camping and perform service to others.
 
 To be considered for election, a youth must be a registered member of a unit, must have achieved the rank of First Class, must not have reached their 21st birthday, and must, while registered with a troop or team, have a minimum of 15 days and nights of Scout camping experience, including one (and only one) long term camping experience (6 days/5 nights) within the two years prior to the election.
 
-The ranks of Scouting and the requirements to advance through them are described in the ScoutsBSA Handbook. Only the Troop Scoutmaster and the Assistant Scoutmasters can sign off on advancement requirements for the ranks of Tenderfoot through First Class. Other requirements for advancement include a conference with the Scoutmaster and a Board of Review.
+The ranks of Scouting and the requirements to advance through them are described in the Scout Handbook. Only the Troop Scoutmaster and the Assistant Scoutmasters can sign off on advancement requirements for the ranks of Tenderfoot through First Class. Other requirements for advancement include a conference with the Scoutmaster and a Board of Review.
 
 ## Scoutmaster Conference
 

@@ -1,6 +1,6 @@
 # Finally
 
-You are joining a great organization that includes tens of thousands of adult leaders, interested parents, and the BSA professional staff. Scouting is much more than enjoying the outdoors. The Troop teaches leadership skills and community skills. Scouting also shows youth how they can keep themselves strong and healthy and make the most of school. With hard work and dedication, your Scout will be able to serve as a leader in the Troop and advance in rank along the trail to Eagle.
+You are joining a great organization that includes tens of thousands of adult leaders, interested parents, and the Scouting America professional staff. Scouting is much more than enjoying the outdoors. The Troop teaches leadership skills and community skills. Scouting also shows youth how they can keep themselves strong and healthy and make the most of school. With hard work and dedication, your Scout will be able to serve as a leader in the Troop and advance in rank along the trail to Eagle.
 
 Thank you from the Troop Committee and Troop Leadership for joining Troop 201.
 
