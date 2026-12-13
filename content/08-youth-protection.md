@@ -20,7 +20,7 @@ Extensive guidelines for Youth Protection (now called Safeguarding Youth by Scou
 
 - ***Hazing prohibited***. Hazing and initiations are prohibited and have no part in any Scouting activity.
 
-- ***Junior leader training and supervision***. Adult leaders must monitor and guide the leadership techniques used by junior leaders and ensure that BSA policies are followed.
+- ***Junior leader training and supervision***. Adult leaders must monitor and guide the leadership techniques used by junior leaders and ensure that Scouting America policies are followed.
 
 ## YPT Parents Guide
 Scouting America has developed materials for use in the Scouting program that provide essential information to members and their families. A detachable booklet in the front of the Scout Handbook, “How to Safeguard Your Children: A Parent’s Guide to Abuse Prevention”, provides information to help families recognize and prevent abuse and to increase self-protection skills. It is also available at [https://www.scouting.org/training/youth/parents-guides/](https://www.scouting.org/training/youth/parents-guides/).

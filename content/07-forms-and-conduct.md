@@ -117,7 +117,7 @@ Any accusations regarding Part “A” must be made to the Scoutmaster or in the
 
 Any accusations regarding Part “B” maybe made to the Senior Patrol Leader &/or Assistants, &/or the Scoutmaster. At which time a Special Session of the Patrol Leaders’ Council (PLC) will be called with ONLY the voting members of the PLC, the Scoutmaster, the Accused, and the Accuser(s) in attendance. \[Responses may include a conversation with the Scoutmaster and the Scout’s parents, an apology, and repair or replacement cost where property was damaged or lost. Expulsion from the Troop is almost never an option. A Scout’s advancement is never delayed as a punishment.\] Adult violators of Part “B” maybe reported to either the Scoutmaster or the Troop Committee Chair.
 
-Any accusation of physical injury or hazing must also be reported to the Scoutmaster immediately, and will be handled under the Youth Protection reporting rules above, not only by the PLC.
+Any accusation of physical injury or hazing must also be reported to the Scoutmaster immediately, and will be handled under the reporting rules in the Youth Protection Program section, not only by the PLC.
 
 **Accepted by SCOUT / ADULT LEADER \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 
