@@ -39,5 +39,3 @@ Troop 201 invites every Scout to join our fellowship for friendship, fun and adv
 ## I sometimes see 201 B or 201 G; what’s that all about?
 
 From 2019 through 2024 there were officially two separate ScoutsBSA Troops at Immaculate Conception Church: one for boys (201 B) and one for girls (201 G). The two troops met at the same time, participated in the same events, and shared the same adult volunteers – they were effectively one troop. In September 2024 the two troops officially combined into one as part of a pilot program where ScoutsBSA offered mixed-gender units. That pilot program became official in December 2025, so now there is just one Troop 201 and it accepts all genders.
-
-We are a welcoming and inclusive Troop: Scouts of all races, religions, nationalities, gender identities, and disabilities can join and participate fully. We use traditional gendered terms within this document, but please understand we mean that to be inclusive of all forms of expression.
