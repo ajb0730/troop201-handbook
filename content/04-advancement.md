@@ -18,7 +18,7 @@ Scout advancement is a four-step process:
 
 ### Getting to First Class
 
-The Troop takes responsibility to motivate Scouts to get to First Class. From the time Scouts enter the Troop through the time they earn their First-Class rank, they learn basic Scouting skills to camp, hike, swim, cook, tie knots, render first aid, and perform various tasks outdoors and to work as members of a team. With those first steps Scouts begin to build themselves physically, mentally, and morally. A Scout will start to embrace the ideals of Scouting. The First Class rank is a sign that the Scout has mastered the fundamentals of Scouting and can begin the process of learning to lead others and, in the process, refine learned skills and develop additional ones.
+The Troop takes responsibility to motivate Scouts to get to First Class. From the time Scouts enter the Troop through the time they earn their First Class rank, they learn basic Scouting skills to camp, hike, swim, cook, tie knots, render first aid, and perform various tasks outdoors and to work as members of a team. With those first steps Scouts begin to build themselves physically, mentally, and morally. A Scout will start to embrace the ideals of Scouting. The First Class rank is a sign that the Scout has mastered the fundamentals of Scouting and can begin the process of learning to lead others and, in the process, refine learned skills and develop additional ones.
 
 ### After First Class
 
