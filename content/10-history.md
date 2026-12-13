@@ -40,14 +40,14 @@ In 2019, the Troop Committee created the Bob Gabage Memorial Scout Award in his 
 
 Also in 2019, the Troop Committee obtained permission from the Chartering Organization, Immaculate Conception BVM Church, to form a Girl Troop following the historic changes at Scouts BSA. Greg Lester took on duties as founding Scoutmaster with Stacey Wilson as Assistant Scoutmaster. The first Patrol formed with five members to create the Pink Fluffy Wolves Patrol. There was much rejoicing.
 
-In 2020, the Sea Scout Ship officially dissolved. Also, a Pandemic occurred, which put a huge damper on things and encouraged Troop 201 to look to the roots of Scouting in the Patrol Method. That year, Stacey Wilson was exiled to Ohio, and Jess Barnett took on duties as Assistant Scoutmaster of 201G and brains of the organization.
+In 2020, the Sea Scout Ship officially dissolved. Also, a Pandemic occurred, which put a huge damper on things and encouraged Troop 201 to look to the roots of Scouting in the Patrol Method. That year, Stacey Wilson was exiled to Ohio, and Jessica Barnett took on duties as Assistant Scoutmaster of 201G and brains of the organization.
 
 In 2021, we suffered through the Pandemic, which gave a good number of Scouts time to get around to earning their Eagle Rank in ‘21 and ‘22.
 
 In 2022, Cristian Pardo became Assistant Scoutmaster of Troop 201B and a succession plan was made.
 
-Jess Barnett became Scoutmaster of 201 G starting in 2023, and banished Greg Lester to the role of Assistant Scoutmaster (for which he was grateful).
+Jessica Barnett became Scoutmaster of 201 G starting in 2023, and banished Greg Lester to the role of Assistant Scoutmaster (for which he was grateful).
 
 In 2024, Andrew Barnett ascended to the Committee Chair throne, and Cristian Pardo was named Scoutmaster of 201 B. Joshua Jackson, feeling the call to don the uniform again, joined as Assistant Scoutmaster.
 
-In September 2024 a national pilot program for combined troops became available, and Troops 201 B and 201 G merged to become Troop 201 and welcoming of all genders. Jess Barnett became the Scoutmaster, while Cristian Pardo returned to Assistant Scoutmaster (and Cubmaster of Pack 210). Later that year, Jennifer and Scott Migliori joined as Assistant Scoutmasters, and in 2025 Greg Lester “retired” from Assistant Scoutmaster to become a Committee Member. At the end of August 2026, Joshua Jackson became Scoutmaster, and Jess Barnett returned to being an Assistant Scoutmaster.
+In September 2024 a national pilot program for combined troops became available, and Troops 201 B and 201 G merged to become Troop 201 and welcoming of all genders. Jessica Barnett became the Scoutmaster, while Cristian Pardo returned to Assistant Scoutmaster (and Cubmaster of Pack 210). Later that year, Jennifer and Scott Migliori joined as Assistant Scoutmasters, and in 2025 Greg Lester “retired” from Assistant Scoutmaster to become a Committee Member. At the end of August 2026, Joshua Jackson became Scoutmaster, and Jessica Barnett returned to being an Assistant Scoutmaster. Jessica was recognized with the Unit Leader Award of Merit for her role as Scoutmaster. In December 2026, Jessica and Andrew Barnett received the Edward Town Taws Community Service Award, in part for their work with Troop 201 and Scouting in Jenkintown.

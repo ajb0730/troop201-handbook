@@ -4,7 +4,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 
 ## 2026.2
 
-- Joshua Jackson became Scoutmaster and Jessica Barnett returned to being an Assistant Scoutmaster at the end of August 2026; adult leader list and history updated.
+- Joshua Jackson became Scoutmaster and Jessica Barnett returned to being an Assistant Scoutmaster at the end of August 2026; adult leader list and history updated. History also notes the Unit Leader Award of Merit and the Edward Town Taws Community Service Award, and uses "Jessica" throughout.
 
 ## 2026.1
 
