@@ -2,7 +2,7 @@
 
 Welcome to Scouts BSA Troop 201!
 
-By becoming a parent of a Scout in Troop 201, you are setting your child out on the grand adventure of Scouting. This Handbook will tell you what Scouting is about, what you will be expected to do, and what it will cost. The following pages describe the organization of a Troop and the advancement pattern that your Scout will follow.
+Your child joining Troop 201 is the start of a grand adventure in Scouting, and you are part of it. This Handbook will tell you what Scouting is about, what you will be expected to do, and what it will cost. The following pages describe the organization of a Troop and the advancement pattern that your Scout will follow.
 
 A PDF copy of this handbook, matching the version on the website, is available at [https://handbook.jenkintowntroop201.org/handbook.pdf](https://handbook.jenkintowntroop201.org/handbook.pdf).
 
