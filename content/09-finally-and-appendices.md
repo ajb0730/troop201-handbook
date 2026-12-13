@@ -14,6 +14,8 @@ Current Troop forms and policies are posted at [https://jenkintowntroop201.org/d
 
 - [Activity Consent Form](https://jenkintowntroop201.org/s/Activity-Consent-Form-and-Approval-by-Parents-or-Legal-Guardian.pdf), for each outing
 
+- [Family Resource Survey](https://docs.google.com/forms/d/e/1FAIpQLSczbbdxlYXyYaYZU58MK6GKBTAdNL1T7wqbUyf1VpQnXaDTuw/viewform), where families tell us how they can help
+
 - Code of Conduct (printed in this handbook; please sign and return)
 
 - [Cell Phone Policy](https://jenkintowntroop201.org/s/Cell-Phone-Policy.pdf) and [Respiratory Illnesses Policy](https://jenkintowntroop201.org/s/Respiratory-Illnesses-Policy.pdf)
