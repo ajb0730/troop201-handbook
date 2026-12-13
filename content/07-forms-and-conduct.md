@@ -14,7 +14,7 @@ Parents who drive Scouts must follow the Troop’s [Volunteer Drivers](https://j
 
 Other special consent forms may be required for activities such as camping trips and activities the Troop holds. The permission slips for each activity request current medical information and authorization for treatment. All forms must be filled out as required or a Scout may not participate in the program.
 
-Please return required completed forms promptly, for example the medical and insurance forms.
+Please return required completed forms promptly, for example the medical and activity consent forms.
 
 # Conduct and Discipline Policy
 
