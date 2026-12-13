@@ -30,7 +30,7 @@ Bump `version` in `data.yml` (`year.revision`) and add a matching `## <version>`
 ## Workflow and publishing
 
 - `main` is protected by rulesets (`protect-main`, `protect-release-tags`): no direct pushes, force-pushes or deletion; changes land by PR with the `build` check passing and one approval from the code owner (`.github/CODEOWNERS`, `@ajb0730`). The owner can bypass the approval requirement on their own PRs only (not direct pushes). `v*` tags can't be moved or deleted.
-- Work on a branch, open a PR with `gh-as ajb0730 pr create`, and let the owner approve or merge. Never push to `main`.
+- Work on a branch, open a PR with `gh-as ajb0730 pr create`, and never push to `main`. The owner (`ajb0730`) is the sole author, approver and merger, and cannot approve their own PRs, so every PR is merged with the admin override: once `build` passes and any requested review loop is clean, merge with `gh-as ajb0730 pr merge <n> --squash --delete-branch --admin`. A blocked-by-approval message is expected, not a reason to stop and ask; the only prerequisite is that the user has authorized merging that PR.
 - `.github/workflows/ci.yml`: `build` runs on every PR and push; `release` runs on push to `main` only when repository variable `PUBLISH` is `true` and `v<version>` (from `data.yml`) has no tag yet. It tags, creates a GitHub Release with the PDF and the changelog notes, and deploys GitHub Pages at `handbook.jenkintowntroop201.org` (DNS CNAME `handbook` to `ajb0730.github.io`, set in Squarespace). `PUBLISH` is not set yet, so nothing is published; see the publishing issue.
 - Shell: this machine runs the Bash tool under Homebrew bash (`CLAUDE_CODE_SHELL` in `~/.claude/settings.json`).
 
