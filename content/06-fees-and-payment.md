@@ -28,7 +28,7 @@ The annual fee for each Scout is collected at the start of the new Scout calenda
 
 \*2024 was a special year as the national organization moved to charge registration directly to families instead of through units. Units still needed to register themselves and all adult volunteers. Troop 201 committee decided to include the adult and unit registration costs into the monthly dues and charge no registration from then on. However, the implementation of the system was postponed until 2025, which implied that units had to collect registration directly from families, nonetheless. Given that the cost of registering adults and the two troops are included in the monthly dues, families were charged just the cost of registering the scout ($83).
 
-The Cradle of Liberty Council currently has a Campership Program to help assist in the annual Scout summer camp program. These forms can be obtained from the Council website [www.colbsa.org](http://www.colbsa.org) or the Scoutmaster.
+The Cradle of Liberty Council currently has a Campership Program to help assist in the annual Scout summer camp program. Information and application forms can be found on the [Council’s Financial Assistance page](https://scoutingphilly.org/adventures/camping/camperships/) or obtained from the Scoutmaster.
 
 ## Dues
 
