@@ -2,7 +2,7 @@
 
 Boy Scout Troop 201 was founded by Robert Gabage, Cub Master of Cub Scout Pack 210, as a potential answer to the on-going loss of boys from his Cub Pack to Scout Troops outside of Jenkintown Borough, and because a high percentage of cub scouts who entered the other Troops quit Scouting within one year of leaving the Cub Pack.
 
-Mr. Gabage established his Troop at Immaculate Conception Roman Catholic Church. The Troop 201 was chartered by the Cradle of Liberty, BSA Council \[COLBSA\] in December of 2002. It was of interest that Immaculate Conception Church had previously chartered a Boy Scout Troop twelve years earlier whose number was also 201.
+Mr. Gabage established his Troop at Immaculate Conception BVM Church. The Troop 201 was chartered by the Cradle of Liberty, BSA Council \[COLBSA\] in December of 2002. It was of interest that the Church had previously chartered a Boy Scout Troop twelve years earlier whose number was also 201.
 
 In addition to Scoutmaster Gabage, the Chapter Organizational Representative; the other dedicated leaders of the first Troop Committee were: Monsignor John Conahan, Institution Head; Kenneth Mullen, Committee Chair; William Brennen and Tom Klos, Committee Members; and Keith Gabage and Joseph Ermigotti, Assistant Scoutmasters.
 
@@ -38,7 +38,7 @@ In 2019, the Troop Committee created the Bob Gabage Memorial Scout Award in his 
 
 2024: Benjamin L.
 
-Also in 2019, the Troop Committee obtained permission from the Chartering Organization, Immaculate Conception, to form a Girl Troop following the historic changes at ScoutsBSA. Greg Lester took on duties as founding Scoutmaster with Stacey Wilson as Assistant Scoutmaster. The first Patrol formed with five members to create the Pink Fluffy Wolves Patrol. There was much rejoicing.
+Also in 2019, the Troop Committee obtained permission from the Chartering Organization, Immaculate Conception BVM Church, to form a Girl Troop following the historic changes at ScoutsBSA. Greg Lester took on duties as founding Scoutmaster with Stacey Wilson as Assistant Scoutmaster. The first Patrol formed with five members to create the Pink Fluffy Wolves Patrol. There was much rejoicing.
 
 In 2020, the Sea Scout Ship officially dissolved. Also, a Pandemic occurred, which put a huge damper on things and encouraged Troop 201 to look to the roots of Scouting in the Patrol Method. That year, Stacey Wilson was exiled to Ohio, and Jess Barnett took on duties as Assistant Scoutmaster of 201G and brains of the organization.
 

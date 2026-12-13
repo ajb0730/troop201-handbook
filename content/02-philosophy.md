@@ -1,6 +1,6 @@
 # How Scouting Works, Part 1: The Philosophy of Scouting
 
-ScoutsBSA Troop 201 is a program of the Boy Scouts of America as implemented by Immaculate Conception Church BVM. The following are based on, and more specific refinements of, the [Mission and Vision of Scouting America](https://www.scouting.org/legal/mission/):
+ScoutsBSA Troop 201 is a program of the Boy Scouts of America as implemented by Immaculate Conception BVM Church. The following are based on, and more specific refinements of, the [Mission and Vision of Scouting America](https://www.scouting.org/legal/mission/):
 
 ## Mission
 

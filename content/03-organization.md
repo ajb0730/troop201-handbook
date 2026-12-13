@@ -8,7 +8,7 @@ Troop 201 is a Family Troop, meaning we accepts all genders. On trips, we recogn
 
 ## Chartered Organization
 
-Every Troop is sponsored by an organization. The Chartered Organization for Troop 201 is the Church of the Immaculate Conception BVM. **You do not need to be a member of the Church or be Catholic to be part of Troop 201**. The Chartered Organization shares our objectives for the Scouts and ensures that there is adequate, trained leadership. A Chartered Organization Representative acts as liaison between us and the Church.
+Every Troop is sponsored by an organization. The Chartered Organization for Troop 201 is Immaculate Conception BVM Church. **You do not need to be a member of the Church or be Catholic to be part of Troop 201**. The Chartered Organization shares our objectives for the Scouts and ensures that there is adequate, trained leadership. A Chartered Organization Representative acts as liaison between us and the Church.
 
 ## Troop Committee
 
