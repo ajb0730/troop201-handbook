@@ -4,7 +4,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 
 ## 2026.1
 
-- Handbook converted from a Word document to Markdown source (published at <https://github.com/ajb0730/troop201-handbook>). Text is otherwise unchanged from 2026.0.
+- Handbook converted from a Word document to Markdown source (published at <https://github.com/ajb0730/troop201-handbook>). Apart from the changes listed below, text is unchanged from 2026.0.
 - Youth names in the history are shortened to first name and last initial.
 - Two former committee members, shown struck through in 2026.0, are removed from the committee list.
 - Added a version number and this changelog.

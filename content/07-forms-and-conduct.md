@@ -66,7 +66,7 @@ Be advised that National Scout policy prohibits alcohol and/or drug use by ***an
 
 - Follow the Scout Laws and Oath.
 
-## Troop Mobile Phone Rules
+## Cell Phone Policy
 Scouts and volunteers follow the Troop’s Cell Phone Policy, which is available at [https://jenkintowntroop201.org/documents](https://jenkintowntroop201.org/documents).
 
 ## Safety
@@ -89,11 +89,11 @@ Jenkintown, PA
 
 **A VIOLATION OF THE FOLLOWING IS VERY SERIOUS AND WILL BE REFERRED IMMEDIATELY TO THE SCOUTMASTER AND THE TROOP COMMITTEE CHAIR, WHO WILL DECIDE THE RESPONSE WITH THE SCOUT AND THE SCOUT’S PARENTS:**
 
-**No Member of the Troop may possess, distribute, transport, consume, or use any alcoholic beverage or controlled substance (including marijuana), or have drug paraphernalia, while on or at a Scouting event.**
+**No Member of the Troop may possess, distribute, transport, consume, or use any alcoholic beverage, illegal drug, or marijuana, or misuse any prescription medication, or have drug paraphernalia, while on or at a Scouting event. Medication prescribed for a Scout or leader and taken as directed is allowed.**
 
 **No Youth Member (under 18 years old) may possess or use any tobacco or nicotine product, including e-cigarettes and vaping devices, while on or at a Scouting event.**
 
-**Scouting events are smoke-free and vape-free. An adult who uses tobacco or vaping products may do so only in a designated area away from all Scouts and other participants, and adults may not allow any youth to use them or be present in that area.**
+**Tobacco and vaping are not permitted at Scouting events, except that an adult may use them in a designated area away from all Scouts and other participants. Adults may not allow any youth to use them or be present in that area.**
 
 **PART “B”**
 
@@ -116,6 +116,8 @@ Jenkintown, PA
 Any accusations regarding Part “A” must be made to the Scoutmaster or in the case that the Scoutmaster is the violator then to the Troop Committee Chair.
 
 Any accusations regarding Part “B” maybe made to the Senior Patrol Leader &/or Assistants, &/or the Scoutmaster. At which time a Special Session of the Patrol Leaders’ Council (PLC) will be called with ONLY the voting members of the PLC, the Scoutmaster, the Accused, and the Accuser(s) in attendance. \[Responses may include a conversation with the Scoutmaster and the Scout’s parents, an apology, and repair or replacement cost where property was damaged or lost. Expulsion from the Troop is almost never an option. A Scout’s advancement is never delayed as a punishment.\] Adult violators of Part “B” maybe reported to either the Scoutmaster or the Troop Committee Chair.
+
+Any accusation of physical injury or hazing must also be reported to the Scoutmaster immediately, and will be handled under the Youth Protection reporting rules above, not only by the PLC.
 
 **Accepted by SCOUT / ADULT LEADER \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 
