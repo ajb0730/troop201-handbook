@@ -18,6 +18,15 @@ The Troop Committee is made up of adult volunteers who function as an administra
 
 Except during designated weeks in July and August, the Troop normally meets year-round on **{{meeting_when}} in {{meeting_place}}.**
 
+The monthly schedule is:
+
+- **First and third Wednesdays:** regular Troop meetings
+- **Second Wednesday:** Advancement Night
+- **Fourth Wednesday:** Patrol Leaders’ Council (PLC) meeting
+- **Fifth Wednesday:** no meeting, unless the PLC calls a special meeting
+
+Some nights, especially Advancement Nights, we may meet in the cafeteria of the school building attached to the church instead of the Church Hall.
+
 Changes to the meeting schedule will be announced as early as possible to allow for proper planning. The Troop usually does not meet if Jenkintown School District is off from school during a scheduled meeting night.
 
 Meetings give youth leadership opportunities and a place to plan outings and other troop activities. They also include lively games and competition, and experiences toward advancement and merit badges. Meetings occasionally feature outside speakers to reinforce the principles of Scouting.

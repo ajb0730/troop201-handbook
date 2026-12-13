@@ -2,6 +2,11 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.9
+
+- Troop Meetings: added the monthly schedule (regular meetings, Advancement Night, PLC meeting, fifth Wednesday) and the possible cafeteria location.
+- Troop Parents: named the "Scouts This Week" email list and linked the sign-up page and the archive of previous emails.
+
 ## 2026.8
 
 - Introduction: reworded the opening sentence so it no longer reads as becoming a parent by joining the Troop.
