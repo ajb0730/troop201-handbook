@@ -2,6 +2,17 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.4
+
+- History: corrected the Bob Gabage succession, "Chartered Organization Representative" and "Cubmaster" wording, and fixed "complement".
+- Aims and methods of Scouting now match Scouting America (personal fitness; added the Ideals and Uniform methods).
+- Introduction: unverified claims about the Supreme Court and Congress replaced with sourced examples of Eagle Scouts, with footnotes, and a link to the PDF download.
+- Order of the Arrow eligibility now includes the 15 days and nights of camping.
+- Scoutbook link and name updated; uniform shop details updated (Washington Crossing Council Scout Shop).
+- Typo fixes: "accept", "the Scout learns/explains", "Thrifty", a missing period, and shorter repeated text under Required Forms.
+- Code of Conduct form starts on its own page, with the signature lines kept together.
+- Appendices replaced with links to the current forms and policies on the Troop website; driver insurance form replaced by the Volunteer Drivers rules; Emergency Health Form added.
+
 ## 2026.3
 
 - The list of Bob Gabage Memorial Scout Award winners is replaced with a link to the Troop website, where all winners (including 2025 and 2026) are listed.

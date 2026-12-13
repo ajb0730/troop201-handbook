@@ -4,7 +4,7 @@ Troop 201 is part of the Washington District of the Cradle of Liberty Council. T
 
 ## All Genders in Scouting
 
-Troop 201 is a Family Troop, meaning we accepts all genders. On trips, we recognize separation for privacy in terms of tenting/cabins and lavatory facilities.
+Troop 201 is a Family Troop, meaning we accept all genders. On trips, we recognize separation for privacy in terms of tenting/cabins and lavatory facilities.
 
 ## Chartered Organization
 
@@ -86,7 +86,7 @@ The role of the parent within Troop 201 is to be supportive of the Troop’s eff
 
 - **Sew.** Or teach your Scout to sew badges on the Scout uniform.
 
-- **Be safe.** Parents are responsible for picking up their Scouts after a Troop activity or, at least, to be home when the Scout is dropped off by the Troop. The Troop will not leave a Scout at home after a Troop activity unless a responsible adult is present. If a Scout is to be dropped off somewhere other than home or to be picked up by someone other than a family member or the parent of another Scout in the Troop, you must tell an adult leader in writing prior to the Troop activity (e.g., a note on the permission slip for that activity)
+- **Be safe.** Parents are responsible for picking up their Scouts after a Troop activity or, at least, to be home when the Scout is dropped off by the Troop. The Troop will not leave a Scout at home after a Troop activity unless a responsible adult is present. If a Scout is to be dropped off somewhere other than home or to be picked up by someone other than a family member or the parent of another Scout in the Troop, you must tell an adult leader in writing prior to the Troop activity (e.g., a note on the permission slip for that activity).
 
 ## Uniforms
 We don’t make Scouts wear uniforms to hide the differences between them or rob them of individuality. By wearing the uniform, Scouts give each other strength, support, and unity. With different activity and advancement patches, each uniform becomes unique to the Scout.
@@ -105,11 +105,12 @@ Troop 201 provides each Scout with a Neckerchief, Neckerchief slide, Scout Handb
 
 The uniform and associated parts may be purchased at the following Scout Shops or on-line. It is also acceptable to wear secondhand uniforms in good repair. A Scout is thrifty, after all.
 
-| Valley Forge Scout Shop | Bucks County Council Shop | Online |
+| Valley Forge Scout Shop | Washington Crossing Council Scout Shop | Online |
 |---|---|---|
 | 901 E 8th Ave Ste 103 | 1 Scout Way | [Scoutstuff.org](http://www.scoutstuff.org) |
-| King of Prussia, PA 19406 | Doylestown, PA 18901-4915 | |
-| 610-989-9626 | 215-348-9346 | |
+| King of Prussia, PA 19406 | Doylestown, PA 18901 | |
+| 610-989-9626 | 215-348-7205 ext. 333 | |
+| <https://scoutingphilly.org/about/scoutshop/> | <https://www.wccscouting.org/scout-shop/> | |
 
 \* **Sashes:** You can only wear one sash at a time. When in doubt, ask.
 \*\* **Green pants:** We realize the official pants do not fit everyone comfortably. Instead, we ask that you find comfortable olive-green pants or shorts that approximate the official color. When in doubt, feel free to ask. Everyone loves talking about pants.

@@ -1,10 +1,10 @@
 # Brief History of Troop 201
 
-Boy Scout Troop 201 was founded by Robert Gabage, Cub Master of Cub Scout Pack 210, as a potential answer to the on-going loss of boys from his Cub Pack to Scout Troops outside of Jenkintown Borough, and because a high percentage of cub scouts who entered the other Troops quit Scouting within one year of leaving the Cub Pack.
+Boy Scout Troop 201 was founded by Robert Gabage, Cubmaster of Cub Scout Pack 210, as a potential answer to the on-going loss of boys from his Cub Pack to Scout Troops outside of Jenkintown Borough, and because a high percentage of cub scouts who entered the other Troops quit Scouting within one year of leaving the Cub Pack.
 
 Mr. Gabage established his Troop at Immaculate Conception BVM Church. The Troop 201 was chartered by the Cradle of Liberty, BSA Council \[COLBSA\] in December of 2002. It was of interest that the Church had previously chartered a Boy Scout Troop twelve years earlier whose number was also 201.
 
-In addition to Scoutmaster Gabage, the Chapter Organizational Representative; the other dedicated leaders of the first Troop Committee were: Monsignor John Conahan, Institution Head; Kenneth Mullen, Committee Chair; William Brennen and Tom Klos, Committee Members; and Keith Gabage and Joseph Ermigotti, Assistant Scoutmasters.
+In addition to Scoutmaster Gabage, the Chartered Organization Representative; the other dedicated leaders of the first Troop Committee were: Monsignor John Conahan, Institution Head; Kenneth Mullen, Committee Chair; William Brennen and Tom Klos, Committee Members; and Keith Gabage and Joseph Ermigotti, Assistant Scoutmasters.
 
 The first contingent of five cub scouts (Robert G., Matthew G., Kevin K., Matthew M. and Robert M.) from Pack 210 joined at the first meeting of the Troop in February of 2003.
 
@@ -16,11 +16,11 @@ These dedicated individuals along with the scouts have built Troop 201 into an a
 
 Over the time period involved here, the Troop, its leaders and scouts were very active participating in the summer camping experience. An agreement between the Scoutmaster and the scouts to attend Cradle of Liberty BSA Camps led to Camp Hart as the site of the first summer camping experience followed by Resica Falls and Treasure Island during subsequent summers. As a result of camping experiences seventeen scouts were admitted to the prestigious Order of the Arrow, Scouting’s National Honor Society. Some of these members have served in Lodge level positions, while OA Chapter Leadership has been carried out almost exclusively by scouts from Troop 201 since 2005. Troop Members also participated as Cradle of Liberty Camp Staff Members over the years. During the summer of 2006 two Scouts from the Troop participated in the exciting scouting adventure called the Philmont Expedition held in Arizona. During their summer camping experiences and during the year the Scouts of the Troop have been active in working to achieve higher ranks in scouting.
 
-The Troop’s Senior Scouts along with Scoutmaster Robert Gabage established Sea Scout Ship 201 to compliment the Troop, and established a co-ed program for high school youth of the community called “High Adventure.”
+The Troop’s Senior Scouts along with Scoutmaster Robert Gabage established Sea Scout Ship 201 to complement the Troop, and established a co-ed program for high school youth of the community called “High Adventure.”
 
 The Troop as a Unit or individually has been active in participating in many public activities for which they have received recognition such as BSA World Conservation, NCCS Gold Medallion, Washington District Klondike Derby, Washington District Day Camp Webelos Overnighter and many others including acting as Color Guard for President Bush’s National Prayer Breakfast in Washington, DC.
 
-Bob Gabage served Troop 201 and Sea Scout Ship 201 for many years until his untimely passing in April 2018. Andrew Barnett joined the Troop in late 2015 as an Assistant Scoutmaster and had taken over as Scoutmaster from Bob in January 2018. Greg Lester later joined Troop 201 B as an Assistant Scoutmaster.
+Bob Gabage served Troop 201 and Sea Scout Ship 201 for many years. In January 2018 he moved from Scoutmaster to Troop Committee Chair, a role he held until his untimely passing in April 2018. Andrew Barnett joined the Troop in late 2015 as an Assistant Scoutmaster and took over as Scoutmaster from Bob in January 2018. Greg Lester later joined Troop 201 B as an Assistant Scoutmaster.
 
 In 2019, the Troop Committee created the Bob Gabage Memorial Scout Award in his honor. Each year, the Troop 201’s Scoutmasters nominate Scouts who best exemplify the Scout Spirit and leadership within the Troop, with the final decision made by the Troop Committee.
 
