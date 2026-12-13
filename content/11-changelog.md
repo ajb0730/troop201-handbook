@@ -2,6 +2,10 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.2
+
+- Joshua Jackson became Scoutmaster and Jessica Barnett returned to being an Assistant Scoutmaster at the end of August 2026; adult leader list and history updated. History also notes the Unit Leader Award of Merit and the Edward Town Taws Community Service Award, and uses "Jessica" throughout.
+
 ## 2026.1
 
 - Handbook converted from a Word document to Markdown source (published at <https://github.com/ajb0730/troop201-handbook>). Apart from the changes listed below, text is unchanged from 2026.0.
