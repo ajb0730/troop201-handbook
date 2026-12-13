@@ -13,12 +13,20 @@ Replace the single Word file with plain-text source that is easy to review and u
 - Publish: GitHub Actions builds on push to `main` and deploys to GitHub Pages on a troop subdomain; the Squarespace site links to it. Fallback: paste the HTML into a Squarespace Code block.
 - Sequence: mechanical conversion first (checkable against the docx), content fixes as separate commits.
 
-## Open decisions
-1. Section files vs one file.
-2. Web: GitHub Pages on a subdomain (automatic, indexed by Google, not by Squarespace site search) vs manual paste into a Code block (on-site search, manual) vs Pages content fetched into a Code block.
-3. Who manages DNS for the troop domain.
-4. Template fees and roster, or plain text.
-5. Privacy: whether volunteer names, youth award winners and the Venmo link belong in a public repo.
+## Decisions (2026-12-13)
+1. **Layout:** section files under `content/`, concatenated by the build.
+2. **Web:** GitHub Pages on a troop subdomain, deployed by GitHub Actions on push to `main`; the Squarespace site links to it.
+3. **Repeated facts:** fees, meeting times, roster and payment handle live once in a YAML data file and are referenced as pandoc variables.
+4. **Privacy (public repo):**
+   - Youth are named as first name and last initial only (Scouting America policy for unprotected public content). Applies to award winners and to history names.
+   - The Venmo link may be published. It is a variable, since the troop may move to a Venmo business profile under its own EIN.
+   - Adult volunteer names (current and former, including deceased) may be published in full.
+   - The informal tone of the history section is kept.
+
+## Still open
+- Who manages DNS for the troop domain (needed for the Pages subdomain CNAME).
+- Whether the troop moves Venmo to a business profile (committee decision; fee 1.9% + $0.10 per payment, to verify).
+- Next step: mechanical conversion of the docx, then content fixes as separate commits.
 
 ## Content review
-Findings from the review of the current handbook will be added as `docs/review.md` once the privacy decision is made.
+Findings from the review of the current handbook will be added as `docs/review.md`.
