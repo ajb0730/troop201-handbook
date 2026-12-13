@@ -18,9 +18,9 @@ Please return required completed forms promptly: The job of the volunteer who ke
 
 # Conduct and Discipline Policy
 
-Scouts should strive to uphold the principles in the Scout Oath and Scout Law that are presented in the Scout Handbook and explained in Chapter 24, “the Spirit of Scouting.” It is recognized that Scouting is a learning experience, and that mistakes will be made and unacceptable behavior will manifest itself from time to time. Scouts should, as much as possible, be given the opportunity to learn from their errors.
+Scouts should strive to uphold the principles in the Scout Oath and Scout Law that are presented and explained in the Scout Handbook. It is recognized that Scouting is a learning experience, and that mistakes will be made and unacceptable behavior will manifest itself from time to time. Scouts should, as much as possible, be given the opportunity to learn from their errors.
 
-Troop policy is not to insist on a rigid code of conduct, but to ensure a measure of orderliness and control that is necessary for: safety to troop members and others; assuring troop meeting goals are achieved; and creating a fun and learning experience for all participants.
+Troop policy is not to insist on a rigid code of conduct, but to ensure a measure of orderliness and control that is necessary for: safety to troop members and others; assuring troop meeting goals are achieved; and creating a fun and learning experience for all participants. The Troop will always try to help a Scout who makes a mistake, and expulsion is almost never an option.
 
 Fighting, cussing, hitting, harassing, or in any way causing harm or subjecting a Scout to harm is out of character with Scouting and is prohibited. Scouts in Troop 201 (and, similarly, any family members) must protect and respect church property as well as the property of the Troop and their fellow Scouts. Scouts are responsible for any damage or loss incurred.
 
@@ -87,11 +87,13 @@ Jenkintown, PA
 
 **PART “A”**
 
-**IMMEDIATE EXPULSION FROM THE TROOP FOR VIOLATING THE FOLLOWING:**
+**A VIOLATION OF THE FOLLOWING IS VERY SERIOUS AND WILL BE REFERRED IMMEDIATELY TO THE SCOUTMASTER AND THE TROOP COMMITTEE CHAIR, WHO WILL DECIDE THE RESPONSE WITH THE SCOUT AND THE SCOUT’S PARENTS:**
 
-**No Member of the Troop may possess, use, consume any alcoholic beverage &/or illegal drug or have drug paraphernalia while on or at a Scouting event.**
+**No Member of the Troop may possess, distribute, transport, consume, or use any alcoholic beverage or controlled substance (including marijuana), or have drug paraphernalia, while on or at a Scouting event.**
 
-**No Youth Member (under 18 years old) may possess or use any form of Tobacco product while on or at a Scouting event.**
+**No Youth Member (under 18 years old) may possess or use any tobacco or nicotine product, including e-cigarettes and vaping devices, while on or at a Scouting event.**
+
+**Scouting events are smoke-free and vape-free. An adult who uses tobacco or vaping products may do so only in a designated area away from all Scouts and other participants, and adults may not allow any youth to use them or be present in that area.**
 
 **PART “B”**
 
@@ -113,8 +115,8 @@ Jenkintown, PA
 
 Any accusations regarding Part “A” must be made to the Scoutmaster or in the case that the Scoutmaster is the violator then to the Troop Committee Chair.
 
-Any accusations regarding Part “B” maybe made to the Senior Patrol Leader &/or Assistants, &/or the Scoutmaster. At which time a Special Session of the PLC will be called with ONLY the Voting Members (Green Bars), the Scoutmaster, the Accused, & Accuser(s) in attendance. \[Judgments are at a minimum 1-month extension for Scout Spirit (+ cost of replacement – if required) up thru Expulsion from the Troop.\] Adult violators of Part “B” maybe reported to either the Scoutmaster or the Troop Committee Chair.
+Any accusations regarding Part “B” maybe made to the Senior Patrol Leader &/or Assistants, &/or the Scoutmaster. At which time a Special Session of the Patrol Leaders’ Council (PLC) will be called with ONLY the voting members of the PLC, the Scoutmaster, the Accused, and the Accuser(s) in attendance. \[Responses may include a conversation with the Scoutmaster and the Scout’s parents, an apology, and repair or replacement cost where property was damaged or lost. Expulsion from the Troop is almost never an option. A Scout’s advancement is never delayed as a punishment.\] Adult violators of Part “B” maybe reported to either the Scoutmaster or the Troop Committee Chair.
 
-**Accepted by SCOUT \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+**Accepted by SCOUT / ADULT LEADER \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 
-
+**Accepted by PARENT/GUARDIAN (if SCOUT) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
