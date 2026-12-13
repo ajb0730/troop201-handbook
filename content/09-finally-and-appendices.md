@@ -33,22 +33,15 @@ Current Troop forms and policies are posted at [https://jenkintowntroop201.org/d
 
 ## What to bring on a campout
 
-| | | |
-|---|---|---|
-| Sleeping Bag | Mess Kit | Sewing Kit |
-| Foam Pad | Cup | Flashlight |
-| Sweat Shirt / Sweater | Soap | Spare Batteries |
-| Rain Gear | Toothbrush | Watch |
-| Clothes (x-days) | Toothpaste | Personal ID |
-| Canteen | Comb | Notebook |
-| Silverware | Washcloth | Pen / Pencil |
-| Scout Knife | Towel | Scout Handbook |
-| Permission Slip | | |
+See the [Weekend Packing List](https://jenkintowntroop201.org/s/Packing-List-Weekend.pdf) on the Troop website for what to bring and what to leave at home. It is kept up to date with the other forms and policies at [https://jenkintowntroop201.org/documents](https://jenkintowntroop201.org/documents).
 
-***Do Not Bring***
+### Prohibited items
 
-| | |
-|---|---|
-| Radios | Personal Snack Foods |
-| Electronic Games | Sling Shots |
-| Firearms | |
+- Firearms and ammunition
+- Fireworks and explosives
+- Fixed-blade (sheath) knives
+- Alcohol, illegal drugs, and tobacco or vaping products (see the Code of Conduct for exceptions)
+
+### Valuables
+
+The Troop is not responsible for lost, damaged or stolen items, especially expensive or sentimental ones, including but not limited to electronics and jewelry.
