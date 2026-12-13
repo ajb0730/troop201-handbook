@@ -4,8 +4,6 @@ Issues found in review of the 2026.0 Word handbook. The 2026.1 conversion fixed 
 
 ## Contradictions and errors
 - History: Scoutmaster succession says Bob Gabage served until April 2018 but Andrew Barnett took over in January 2018.
-- Registration: the T-shirt is "included in the cost of registration" and the Troop "provides" handbook and insignia, but registration was folded into dues in 2024-25.
-- The `*2024` fee footnote is convoluted; the fee history stops at 2024 with no current fee.
 - Required Forms numbering starts at "2." for the second item only.
 - PLC meets the fourth Wednesday, 7:00-8:30, the same slot as the troop meeting (author: highlighted).
 - Highlighted for verification (author): patrol leader elections in September and March; SPL election each January and speech requirement; "at least" two Assistant Senior Patrol Leaders.
