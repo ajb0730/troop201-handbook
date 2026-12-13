@@ -55,7 +55,7 @@ Learning to work with other members of a team is an important part of Scouting. 
 
 ## Youth Leadership Positions
 
-- **Assistant Senior Patrol Leader** – fills in for the senior patrol leader. The assistant SPL is also responsible for training and giving direction to the troop quartermaster, scribe, troop historian, librarian, and instructors. **The Senior Patrol Leader appoints at least two Assistant Senior Patrol Leaders, and at least one of them must be a different gender identity from the SPL.**
+- **Assistant Senior Patrol Leader** – fills in for the senior patrol leader. The assistant SPL is also responsible for training and giving direction to the troop quartermaster, scribe, troop historian, librarian, and instructors. **The Senior Patrol Leader appoints at least two Assistant Senior Patrol Leaders, and at least one of them must be of a different gender than the SPL.**
 
 - **Instructor** – teaches one or more advancement skills to troop members.
 
