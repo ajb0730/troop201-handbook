@@ -18,7 +18,7 @@ The purpose of the Troop is to enable young people to enjoy and benefit from the
 
 We are a welcoming and inclusive Troop: Scouts of all races, religions, nationalities, gender identities, and disabilities can join and participate fully. We use traditional gendered terms within this document, but please understand we mean that to be inclusive of all forms of expression.
 
-Troop 201 invites every Scout to join our fellowship for friendship, fun and adventure, and to grow in the spirit of Scouting. Reading it will help you understand how your child can progress through the ranks with your help, and how you can help the Troop as a volunteer.
+Troop 201 invites every Scout to join our fellowship for friendship, fun and adventure, and to grow in the spirit of Scouting. Reading this handbook will help you understand how your child can progress through the ranks with your help, and how you can help the Troop as a volunteer.
 
 # Meet Troop 201 Adult Leaders
 
