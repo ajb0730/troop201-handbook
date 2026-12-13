@@ -2,6 +2,11 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.8
+
+- Introduction: reworded the opening sentence so it no longer reads as becoming a parent by joining the Troop.
+- Merit Badges: "merit badges" now links to the Scouting America merit badge page.
+
 ## 2026.7
 
 - Copy edit: grammar, spelling and capitalization fixes throughout, and clearer wording in the introduction, troop meetings and the "Be prompt" item.
