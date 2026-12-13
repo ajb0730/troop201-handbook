@@ -24,9 +24,10 @@ Replace the single Word file with plain-text source that is easy to review and u
    - The informal tone of the history section is kept.
 
 ## Still open
-- Who manages DNS for the troop domain (needed for the Pages subdomain CNAME).
-- Whether the troop moves Venmo to a business profile (committee decision; fee 1.9% + $0.10 per payment, to verify).
-- Next step: mechanical conversion of the docx, then content fixes as separate commits.
+- GitHub Pages subdomain: DNS is managed in Squarespace, so the CNAME is added there. Subdomain name still to choose (e.g. `handbook.jenkintowntroop201.org`). Then add the Actions workflow and Pages setting.
+- Whether the troop moves Venmo to a business profile (committee decision, later; stay on the personal account for now).
+- Logos and appendix forms (see `docs/open-items.md`).
+- Content fixes from `docs/open-items.md`, as separate commits.
 
-## Content review
-Findings from the review of the current handbook will be added as `docs/review.md`.
+## Status
+- 2026.1: mechanical conversion done; builds to HTML and PDF with `make`. Version appears on the cover and in the footer; changelog is the last section.

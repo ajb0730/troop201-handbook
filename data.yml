@@ -1,0 +1,18 @@
+# Facts that appear in several places. Edit here; content files reference them as {{key}}.
+# Bump on every release and add a matching entry at the top of content/11-changelog.md.
+version: "2026.1"
+
+scoutmaster: Jessica Barnett
+assistant_scoutmasters: Cristian Pardo, Joshua Jackson, Scott Migliori, Jennifer Migliori
+chartered_org_rep: Christina Byler
+committee_chair: Andrew Barnett
+treasurer: Ursula Ramirez
+life_to_eagle: Andrew Barnett
+committee_members: Greg Lester, Garret O’Donovan, Ursula Ramirez, Tekla Simon, Jewls Teneva, Alex Zamparini
+meeting_when: Wednesday nights from 7:00 p.m. to 8:30 p.m.
+plc_when: fourth Wednesday of every month from 7:00 p.m. to 8:30 p.m.
+meeting_place: the Church Hall of the Immaculate Conception BVM Church, 602 West Avenue, Jenkintown, Pa., 19046
+dues_monthly: 20
+dues_months: 10
+dues_cap: 200
+venmo_url: https://account.venmo.com/u/Ursula-Ramirez

@@ -1,0 +1,115 @@
+# How Scouting Works, Part 2: Organization
+
+Troop 201 is part of the Washington District of the Cradle of Liberty Council. The Troop’s organization consists of a Chartered Organization, a Troop Committee, the Troop, and the Troop’s Parents. A lot of parents are involved across these levels of organization. However, never forget that Scouts lead the troop.
+
+## All Genders in Scouting
+
+Troop 201 is a Family Troop, meaning we accepts all genders. On trips, we recognize separation for privacy in terms of tenting/cabins and lavatory facilities.
+
+## Chartered Organization
+
+Every Troop is sponsored by an organization. The Chartered Organization for Troop 201 is the Church of the Immaculate Conception BVM. **You do not need to be a member of the Church or be Catholic to be part of Troop 201**. The Chartered Organization shares our objectives for the Scouts and ensures that there is adequate, trained leadership. A Chartered Organization Representative acts as liaison between us and the Church.
+
+## Troop Committee
+
+The Troop Committee is made up of adult volunteers who function as an administration and support organization for the Troop. They take care of the non-program issues surrounding the troop and are responsible for selecting the Scoutmaster and approving Assistant Scoutmasters. The Troop Committee conducts the Troop Board of Reviews. There are plenty of roles for parents who want to volunteer, and the committee always welcomes suggestions and comments from the parents of Troop 201.
+
+## Troop Meetings
+
+Except during designated weeks in July and August, the Troop normally meets year-round on **{{meeting_when}} in {{meeting_place}}.**
+
+Changes to the meeting schedule will be announced as early as possible to allow for proper planning. The Troop usually does not meet if Jenkintown School District is off from school during a scheduled meeting night.
+
+The purposes of the meeting are to provide leadership opportunities for youth, and to plan outings and other troop activities. To enjoy lively games and competition along with providing experiences toward advancement and merit badge attainment. They will occasionally feature outside speakers on a variety of topics of interest and to reinforce the principles of Scouting.
+
+## Adult Leadership
+
+Our Scoutmasters have responsibility for overseeing all Scouting activities and serve at the pleasure of the Troop Committee. It is their task to make sure that “it happens,” in a purposeful, safe manner, and accomplish the aims of Scouting. They are responsible for training leaders from amongst the Scouts and serve as advisors to the Patrol Leaders’ Council.
+
+The Scoutmasters are assisted in their responsibility by Assistant Scoutmasters, Junior Assistant Scoutmasters and interested parents.
+
+## Patrol and Patrol Leaders
+
+The Troop is a group made up of several patrols. Each Patrol consists of a Patrol Leader and four to ten Scouts. The Scouts in a patrol elect their patrol leader who in turn appoints the assistant patrol leader. Patrol Leader elections are held in September and March of each year.
+
+## Youth Leaders
+
+The Troop has many major leadership positions and positions of responsibility, outlined below, which gives every Scout an opportunity to help keep the troop in operation
+
+***The Senior Patrol Leader (SPL) is the youth leader of the entire* *Troop*** and is elected by popular vote of Scouts in the troop. The SPL is responsible to the Scoutmaster for the operation of all activities of the Troop involving the Scouts. The SPL runs the patrol leader’s council meeting and appoints, with the Scoutmaster’s advice and counsel, other troop youth leaders. The SPL election occurs each January. There are no pre-requisites for running for SPL, and each person running must give a speech to the Troop prior to voting. By tradition no one may serve as Senior Patrol Leader for more than two years.
+
+***The Patrol Leaders’ Council (PLC)*** is made up of the Senior Patrol Leader, Assistant Senior Patrol Leaders, Patrol Leaders, Scribe, Troop Guides and others invited by the SPL. Leadership positions are a commitment by the Scout to active service. The SPL, staff, and Patrol Leaders take on extra obligations. The PLC meets on the **{{plc_when}} in {{meeting_place}}.**
+
+All advancement in rank above First Class requires satisfactory leadership service. A description of other youth leader positions can be found in detail in the Boy Scout Handbook.
+
+Learning to work with other members of a team is an important part of Scouting. There are typically patrol reorganizations in March, as new Scouts join (bridging from Cub Scouting); and in September, at the start of a new program year.
+
+## Youth Leadership Positions
+
+- **Assistant Senior Patrol Leader** – fills in for the senior patrol leader. The assistant SPL is also responsible for training and giving direction to the quartermaster, scribe, troop historian, librarian, and instructors. **The Senior Patrol Leader appoints at least two Assistant Senior Patrol Leaders, and at least one of them must be a different gender identity from the SPL.**
+
+- **Instructor** – teaches one or more advancement skills to troop members.
+
+- **Patrol Leader** – leads the patrol and represents them on the patrol leaders’ council.
+
+- **Assistant Patrol Leader** – fills in for the patrol leader when needed.
+
+- **Troop Guide** – advisor and guide to the new Scout patrol.
+
+- **Troop Order of Arrow Representative** - represents the troop at OA meetings and communicates to the troop OA membership information from the lodge and chapter.
+
+- **Den Chief** – works with a Cub Scout den as a guide.
+
+- **Patrol Quartermaster** – responsible for patrol supplies and equipment.
+
+- **Scribe** – records the PLC minutes and conducts any necessary correspondence.
+
+- **Webmaster** – adds photos and written content to the Troop’s website
+
+## Troop Parents
+
+The role of the parent within Troop 201 is to be supportive of the Troop’s efforts and to provide an atmosphere for Scouts that is conducive to learning and to excel. Parents should try to:
+
+- **The Scout Handbook**. Read it to understand the purpose and methods of Scouting. Parents should try to attend an informal meeting led by the Troop Committee.
+
+- **Support.** Actively follow their Scout’s progress and offer encouragement. Show your Scout that their achievements matter by attending the Troop Courts of Honor for them and their friends.
+
+- **Assist.** Step up, when requested, in all Troop fund-raisers and other activities.
+
+- **Stay informed.** Be aware of the Troop program and annual calendar. Each week, the Scoutmaster will email the Troop (both parents and kids with email addresses) with an update on planned activities and other news.
+
+  - **Scoutbook.** Troop 201 uses Scoutbook, an online service provided by Scouts BSA, to track our Scouts’ progress through the ranks. Each child will be signed up as part of their registration, and parents can follow their advancement online.
+
+  - **Website.** Troop 201 has a website, <https://www.JenkintownTroop201.org/>, where additional information is available. Please become familiar with the resources available on the Troop’s website.
+
+- **Be prompt.** Meet the deadlines for all required forms and fees associated with the Scouting program. (It makes the job of the volunteer who keeps track of all the necessary forms so much easier). It is essential in getting the youth registered for their programs of interest, to plan for adequate leadership and for the planning and purchasing of food and supplies. Delays could mean missing out on activities because space is no longer available.
+
+- **Sew.** Or teach your Scout to sew badges on the Scout uniform.
+
+- **Be safe.** Parents are responsible for picking up their Scouts after a Troop activity or, at least, to be home when the Scout is dropped off by the Troop. The Troop will not leave a Scout at home after a Troop activity unless a responsible adult is present. If a Scout is to be dropped off somewhere other than home or to be picked up by someone other than a family member or the parent of another Scout in the Troop, you must tell an adult leader in writing prior to the Troop activity (e.g., a note on the permission slip for that activity)
+
+## Uniforms
+We don’t make Scouts wear uniforms to hide the differences between them or rob them of individuality. By wearing the uniform, Scouts give each other strength, support, and unity. With different activity and advancement patches, each uniform becomes unique to the Scout.
+
+When we talk uniforms, we usually discuss two types:
+
+**Class A (dress uniform, field uniform):** An official beige Scout shirt, troop neckerchief and slide, merit badge sash\* (if owned), Order of the Arrow sash (if owned), green pants\*\* and/or shorts, belt, and green socks. Scouts may wear the uniform skirt, if they choose to.
+
+**Class B (activity uniform):** Any Troop 201 T-shirt or Council/District activities shirt, green pants, and official scout socks.
+
+Troop 201 requires Scouts to wear their Class A uniform shirt (but not neckerchiefs) at Troop meetings, except when announced otherwise. It is never inappropriate to wear a Class A uniform when in public.
+
+Scouts must wear their uniform shirts to and from all outings and their full uniforms at special events, including Boards of Review (with merit badge sash), Courts of Honor, Scout Sunday, Color Guards (Flag Ceremony), and other activities as specified by the Senior Patrol Leader.
+
+Troop 201 provides each Scout with a Neckerchief, Neckerchief slide, Scout Handbook, Rank badge and Badges of Leadership. Each year, we typically create a new Troop Class “B” T-shirt, which is included in the cost of registration, with additional shirts available at or near cost. The Troop does not re-issue lost items.
+
+The uniform and associated parts may be purchased at the following Scout Shops or on-line. It is also acceptable to wear secondhand uniforms in good repair. A Scout is thrifty, after all.
+
+| Valley Forge Scout Shop | Bucks County Council Shop | Online |
+|---|---|---|
+| 901 E 8th Ave Ste 103 | 1 Scout Way | [Scoutstuff.org](http://www.scoutstuff.org) |
+| King of Prussia, PA 19406 | Doylestown, PA 18901-4915 | |
+| 610-989-9626 | 215-348-9346 | |
+
+\* **Sashes:** You can only wear one sash at a time. When in doubt, ask.
+\*\* **Green pants:** We realize the official pants do not fit everyone comfortably. Instead, we ask that you find comfortable olive-green pants or shorts that approximate the official color. When in doubt, feel free to ask. Everyone loves talking about pants.

@@ -1,0 +1,120 @@
+# Required Forms
+
+## Medical forms
+
+All medical histories and medical treatment forms must be current and turned into the Scoutmaster before Scouts may go on an outing. Adults must also have Personal Health and Medical Record forms completed before they may go on certain outings. Prior to the Troop summer camp program, the Scouts and adults attending will be notified about having a current required Medical form completed. If the Scoutmaster does not have a current completed form prior to departure for summer camp, those individuals will not be able to attend. Forms can be obtained from the Scoutmaster or on-line from the Council web site [www.colbsa.org](http://www.colbsa.org).
+
+***Special Needs***: The Scoutmaster should be notified in writing if a Scout has special medical needs, allergies, or medicines. Please do not just put this kind of information on the consent form. If there is a potentially life-threatening medical condition that your child has, please make a copy and personally hand it to the Scoutmaster. If in doubt, please ask.
+
+## Insurance forms for drivers
+
+Drivers must submit forms which document current automobile insurance liability coverage and number of seatbelts. This form can be found in this packet.
+
+## Permission forms
+
+Other special consent forms may be required for activities such as camping trips and activities the Troop holds. The permission slips for each activity request current medical information and authorization for treatment. All forms must be filled out as required or a Scout may not participate in the program.
+
+Please return required completed forms promptly: The job of the volunteer who keeps track of all of these necessary forms is so much easier when everyone helps by being prompt in returning them (e.g. medical and insurance forms).
+
+# Conduct and Discipline Policy
+
+Scouts should strive to uphold the principles in the Scout Oath and Scout Law that are presented in the Scout Handbook and explained in Chapter 24, “the Spirit of Scouting.” It is recognized that Scouting is a learning experience, and that mistakes will be made and unacceptable behavior will manifest itself from time to time. Scouts should, as much as possible, be given the opportunity to learn from their errors.
+
+Troop policy is not to insist on a rigid code of conduct, but to ensure a measure of orderliness and control that is necessary for: safety to troop members and others; assuring troop meeting goals are achieved; and creating a fun and learning experience for all participants.
+
+Fighting, cussing, hitting, harassing, or in any way causing harm or subjecting a Scout to harm is out of character with Scouting and is prohibited. Scouts in Troop 201 (and, similarly, any family members) must protect and respect church property as well as the property of the Troop and their fellow Scouts. Scouts are responsible for any damage or loss incurred.
+
+Be advised that National Scout policy prohibits alcohol and/or drug use by ***anyone*** at any Troop activity.
+
+# Troop Rules
+
+- Respect Others
+
+- Obey the Scout Sign
+
+- Do your best in following the Scout Oath and Law
+
+## Troop Meeting Rules
+
+- Follow meeting agenda
+
+- Wear your Class A Uniform shirt (or full Class A if specified)
+
+- Bring Scout Handbook to all Troop Meetings for updates and advancement.
+
+- Remain in the meeting room unless a member of the PLC grants permission
+
+- Be polite to all present (verbally and otherwise)
+
+- Follow the Scout Laws and Oath
+
+## Troop Outings Rules
+
+- Every Scout is expected to help set-up, maintain and tear down camp.
+
+- Every Scout is expected to fulfill their assigned Patrol Duties.
+
+- Every Scout is expected to participate in scheduled activities.
+
+- Scoutmaster or Assistant Scoutmasters are to be aware of the whereabouts of Scouts outside the camp area at all times.
+
+- All Scouts will adhere to the Buddy System.
+
+- No Scout or persons shall enter a tent without permission of the person(s) assigned to the tent and an adult present at the time of entrance.
+
+- All Scouts will adhere to the Outdoor Code.
+
+- Follow the Scout Laws and Oath.
+
+## Troop Mobile Phone Rules
+We understand you might want your Scout to carry a mobile phone. A smartphone can be a handy tool as a camera, a compass, or a reference source. However, a Scout is Courteous and must understand when it is appropriate to use one. In short, you can have your phone, but it cannot be a distraction from the activity for either yourself or others. During campouts or Troop meetings, we will generally ask Scouts to refrain from using their phones and to stow them away safely (such as in a leader’s car).
+
+## Safety
+The primary responsibility of the adult volunteers of Troop 201 is for the safety of the Scouts, volunteers, and other participants in the program. Adult volunteers can and will remove people from Troop activities for unsafe behavior, including but not limited to inadequate attire or gear.
+
+The Troop Committee and/or Scoutmasters may make and enforce reasonable policies designed for the safety of all participants and above and beyond those written out in this handbook. Once aware of them, everyone is expected to comply with all reasonable policies and work within the structures and procedures of the Troop to change those policies they don’t agree with.
+
+## Code of Conduct
+On the next page is the Troop 201 Code of Conduct. All Scouts and Adult Leaders may be required to read and sign the document. The document must be returned to the Scoutmaster.
+
+**Troop 201**
+
+Jenkintown, PA
+
+***CODE of CONDUCT***
+
+**All Members of the Troop must adhere to the Scout Oath & Law.**
+
+**PART “A”**
+
+**IMMEDIATE EXPULSION FROM THE TROOP FOR VIOLATING THE FOLLOWING:**
+
+**No Member of the Troop may possess, use, consume any alcoholic beverage &/or illegal drug or have drug paraphernalia while on or at a Scouting event.**
+
+**No Youth Member (under 18 years old) may possess or use any form of Tobacco product while on or at a Scouting event.**
+
+**PART “B”**
+
+**A DISCIPLINARY MEETING OF THE TROOP’S PATROL LEADERS’ COUNCIL (PLC) WILL BE CALLED TO DETERMINE JUDGMENT FOR ANY YOUTH MEMBER WHO COMMITS THE FOLLOWING ON A SCOUTING EVENT:**
+
+- **Physical Injury**
+
+- **Hazing**
+
+- **Destruction of Personal Property** (other than their own)
+
+- **Destruction of Troop Property**
+
+- **Foul or Indecent Language or Act**
+
+- **Stealing**
+
+- **Retaliation** (due to the accusation of violating Part “A &/or B”)
+
+Any accusations regarding Part “A” must be made to the Scoutmaster or in the case that the Scoutmaster is the violator then to the Troop Committee Chair.
+
+Any accusations regarding Part “B” maybe made to the Senior Patrol Leader &/or Assistants, &/or the Scoutmaster. At which time a Special Session of the PLC will be called with ONLY the Voting Members (Green Bars), the Scoutmaster, the Accused, & Accuser(s) in attendance. \[Judgments are at a minimum 1-month extension for Scout Spirit (+ cost of replacement – if required) up thru Expulsion from the Troop.\] Adult violators of Part “B” maybe reported to either the Scoutmaster or the Troop Committee Chair.
+
+**Accepted by SCOUT \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+
+
