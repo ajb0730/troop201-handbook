@@ -20,7 +20,7 @@ Requires `pandoc`, `weasyprint`, and python3 with PyYAML.
 - `data.yml`: facts that appear in more than one place (roster, meeting times, dues, Venmo link, `version`). Content references them as `{{key}}`; the build fails on an undefined key. Add a new repeated fact here rather than retyping it.
 - `style/handbook.css`: web and print styling (page numbers, TOC leaders, page breaks before each `#` heading).
 - `build/cover.html`: cover logo, inserted before the body by the Makefile (`-B`); the logo file is `images/jenkintown-scouting-logo.png`.
-- `images/`: logo assets, embedded into the HTML at build time; see the image exception below for what may be done with them.
+- `images/`: logo assets (`jenkintown-scouting-logo.png` for the cover; the `-navy` copy is the README banner, since the yellow lettering is unreadable on white), embedded into the HTML at build time; see the image exception below for what may be done with them.
 - `Makefile`: pandoc (GFM to HTML), then weasyprint (HTML to PDF). The version appears on the cover and in the PDF footer.
 
 ## Releasing

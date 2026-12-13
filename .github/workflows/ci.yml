@@ -16,7 +16,7 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -q
-          sudo apt-get install -y -q pandoc fonts-liberation fonts-dejavu libpango-1.0-0 libpangoft2-1.0-0
+          sudo apt-get install -y -q pandoc fonts-liberation fonts-dejavu libpango-1.0-0 libpangoft2-1.0-0 poppler-utils
           pip install --quiet weasyprint pyyaml
       - name: Build
         run: make
@@ -25,7 +25,7 @@ jobs:
           test "$(grep -c '{{' dist/handbook.md)" = 0
           test "$(grep -c 'images/jenkintown' dist/site/index.html)" = 0
           test "$(grep -c 'data:image/png' dist/site/index.html)" -ge 1
-          test "$(pdfinfo dist/site/handbook.pdf | awk '/Pages/{print $2}')" -gt 10 || sudo apt-get install -y -q poppler-utils
+          test "$(pdfinfo dist/site/handbook.pdf | awk '/Pages/{print $2}')" -gt 10
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/site
