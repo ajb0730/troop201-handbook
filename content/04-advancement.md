@@ -8,11 +8,11 @@ Everyone advances through the ranks in the following order: Scout, Tenderfoot, S
 
 Scout advancement is a four-step process:
 
-- The Scout Learns (Scouts learns the required thing.)
+- The Scout Learns (the Scout learns the required thing.)
 
 - The Scout is Tested (Scouts demonstrate to leaders that they know the thing.)
 
-- The Scout is Reviewed (Scouts explains what they have learned to the review board.)
+- The Scout is Reviewed (the Scout explains what they have learned to the review board.)
 
 - The Scout is Recognized (Scouts are rewarded for their efforts.)
 

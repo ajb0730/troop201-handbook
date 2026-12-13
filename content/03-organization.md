@@ -4,7 +4,7 @@ Troop 201 is part of the Washington District of the Cradle of Liberty Council. T
 
 ## All Genders in Scouting
 
-Troop 201 is a Family Troop, meaning we accepts all genders. On trips, we recognize separation for privacy in terms of tenting/cabins and lavatory facilities.
+Troop 201 is a Family Troop, meaning we accept all genders. On trips, we recognize separation for privacy in terms of tenting/cabins and lavatory facilities.
 
 ## Chartered Organization
 
@@ -86,7 +86,7 @@ The role of the parent within Troop 201 is to be supportive of the Troop’s eff
 
 - **Sew.** Or teach your Scout to sew badges on the Scout uniform.
 
-- **Be safe.** Parents are responsible for picking up their Scouts after a Troop activity or, at least, to be home when the Scout is dropped off by the Troop. The Troop will not leave a Scout at home after a Troop activity unless a responsible adult is present. If a Scout is to be dropped off somewhere other than home or to be picked up by someone other than a family member or the parent of another Scout in the Troop, you must tell an adult leader in writing prior to the Troop activity (e.g., a note on the permission slip for that activity)
+- **Be safe.** Parents are responsible for picking up their Scouts after a Troop activity or, at least, to be home when the Scout is dropped off by the Troop. The Troop will not leave a Scout at home after a Troop activity unless a responsible adult is present. If a Scout is to be dropped off somewhere other than home or to be picked up by someone other than a family member or the parent of another Scout in the Troop, you must tell an adult leader in writing prior to the Troop activity (e.g., a note on the permission slip for that activity).
 
 ## Uniforms
 We don’t make Scouts wear uniforms to hide the differences between them or rob them of individuality. By wearing the uniform, Scouts give each other strength, support, and unity. With different activity and advancement patches, each uniform becomes unique to the Scout.
