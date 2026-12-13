@@ -85,7 +85,7 @@ Learning to work with other members of a team is an important part of Scouting. 
 
 - **Outdoor Ethics Guide** – teaches and promotes Leave No Trace and outdoor ethics.
 
-- **Webmaster** – adds photos and written content to the Troop’s website
+- **Webmaster** – adds photos and written content to the Troop’s website.
 
 ## Troop Parents
 
