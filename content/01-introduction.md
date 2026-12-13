@@ -32,6 +32,8 @@ Troop 201 invites every Scout to join our fellowship for friendship, fun and adv
 
 **Treasurer**: {{treasurer}}
 
+**Advancement Chair**: {{advancement_chair}}
+
 **Life-to-Eagle Coordinator**: {{life_to_eagle}}
 
 **Committee Members**: {{committee_members}}

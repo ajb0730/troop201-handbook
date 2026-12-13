@@ -4,10 +4,6 @@ Issues found in review of the 2026.0 Word handbook. The 2026.1 conversion fixed 
 
 ## Contradictions and errors
 - Required Forms numbering starts at "2." for the second item only.
-- PLC meets the fourth Wednesday, 7:00-8:30, the same slot as the troop meeting (author: highlighted).
-- Highlighted for verification (author): patrol leader elections in September and March; SPL election each January and speech requirement; "at least" two Assistant Senior Patrol Leaders.
-- An "Advancement Chairman" is mentioned but not on the roster.
-- Junior Assistant Scoutmaster, Historian, Librarian, Quartermaster are mentioned but not defined; Chaplain Aide and Outdoor Ethics Guide are missing.
 - Stale "Scouts BSA" section in TOC no longer applies (TOC is now generated).
 
 ## Verify against current Scouting America policy
@@ -18,8 +14,6 @@ Issues found in review of the 2026.0 Word handbook. The 2026.1 conversion fixed 
 - Eagle Court of Honor: National representative and Eagle kit "donated by the Council".
 - Guide to Safe Scouting wording: female-leader rule, "same gender expression" accommodations, tobacco rule for adults, reporting to the "Council Executive" (Scout Executive; add law enforcement and the Scouts First Helpline).
 - Code of Conduct: "Green Bars" and "Chapter 24" references; the signature line covers only the Scout.
-- ASPL rule requiring a different gender identity from the SPL: confirm intended.
-- Merit badge counselor limit ("two merit badges per family") is ambiguous.
 - History: "Public Service and Water", "Chapter Organizational Representative", "Washington Districts'".
 
 ## Typos

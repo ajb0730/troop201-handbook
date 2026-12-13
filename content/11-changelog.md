@@ -2,6 +2,13 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.13
+
+- Adult leaders: added the Advancement Chair; the Eagle project text now names the Troop Advancement Chair.
+- Youth leadership positions: added Junior Assistant Scoutmaster, Troop Quartermaster (distinct from the Patrol Quartermaster), Troop Historian, Librarian, Chaplain Aide and Outdoor Ethics Guide.
+- Assistant Senior Patrol Leaders: at least one must be of a different gender than the SPL (reworded).
+- Merit badge counselors: a parent or guardian may counsel their own child for no more than two merit badges.
+
 ## 2026.12
 
 - History: the Bob Gabage Memorial Scout Award winners are now mentioned in the award paragraph instead of under their own heading.
