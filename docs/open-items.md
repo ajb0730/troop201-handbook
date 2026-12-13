@@ -3,7 +3,6 @@
 Issues found in review of the 2026.0 Word handbook. The 2026.1 conversion fixed none of them except those listed in the changelog. Items marked (author) were highlighted in the Word file.
 
 ## Contradictions and errors
-- Phones: Mobile Phone Rules allow phones; the campout list says "Do Not Bring: Cell Phones".
 - Council website: `colbsa.org` (campership, medical forms) vs `scoutingphilly.org` (Helpful websites).
 - History: Scoutmaster succession says Bob Gabage served until April 2018 but Andrew Barnett took over in January 2018.
 - Registration: the T-shirt is "included in the cost of registration" and the Troop "provides" handbook and insignia, but registration was folded into dues in 2024-25.

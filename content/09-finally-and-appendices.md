@@ -47,6 +47,6 @@ Thank you from the Troop Committee and Troop Leadership for joining Troop 201.
 
 | | |
 |---|---|
-| Radios | Cell Phones |
-| Electronic Games | Personal Snack Foods |
-| Firearms | Sling Shots |
+| Radios | Personal Snack Foods |
+| Electronic Games | Sling Shots |
+| Firearms | |
