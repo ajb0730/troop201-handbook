@@ -17,7 +17,6 @@ Issues found in review of the 2026.0 Word handbook. The 2026.1 conversion fixed 
 - Junior Assistant Scoutmaster, Historian, Librarian, Quartermaster are mentioned but not defined; Chaplain Aide and Outdoor Ethics Guide are missing.
 - Appendices are listed and the driver form "is in this packet", but no forms are in the handbook.
 - The Bob Gabage award list stops at 2024.
-- Stale "Scouts BSA" section in TOC no longer applies (TOC is now generated).
 
 ## Verify against current Scouting America policy
 - "Four" Aims of Scouting (official: three) and the methods list (missing Ideals and Uniform).
@@ -35,6 +34,6 @@ Issues found in review of the 2026.0 Word handbook. The 2026.1 conversion fixed 
 "we accepts"; "Scouts learns" / "Scouts explains" (four-step list); missing period after the permission-slip example; "thrifty" capitalization in the Scout Law; "maybe" for "may be" in the Code of Conduct; "compliment" for "complement" in the history.
 
 ## Not yet in the repo
-- The BSA logo images (cover and Code of Conduct) and the fleur-de-lis; need a decision on using them in a public repo.
+- The BSA logo in the Code of Conduct header (the cover now uses the Jenkintown Scouting logo, `images/jenkintown-scouting-logo.png`); need a decision on using the BSA logo in a public repo.
 - Appendix forms (permission slip, medical form, driver insurance, survey, insignia guide).
 - Venmo business profile (committee decision); the handle is the `venmo_url` variable in `data.yml`.
