@@ -20,7 +20,7 @@ The Troop’s Senior Scouts along with Scoutmaster Robert Gabage established Sea
 
 The Troop as a Unit or individually has been active in participating in many public activities for which they have received recognition such as BSA World Conservation, NCCS Gold Medallion, Washington District Klondike Derby, Washington District Day Camp Webelos Overnighter and many others including acting as Color Guard for President Bush’s National Prayer Breakfast in Washington, DC.
 
-Bob Gabage served Troop 201 and Sea Scout Ship 201 for many years until his untimely passing in April 2018. Andrew Barnett joined the Troop in late 2015 as an Assistant Scoutmaster and had taken over as Scoutmaster from Bob in January 2018. Greg Lester later joined Troop 201 B as an Assistant Scoutmaster.
+Bob Gabage served Troop 201 and Sea Scout Ship 201 for many years. In January 2018 he moved from Scoutmaster to Troop Committee Chair, a role he held until his untimely passing in April 2018. Andrew Barnett joined the Troop in late 2015 as an Assistant Scoutmaster and took over as Scoutmaster from Bob in January 2018. Greg Lester later joined Troop 201 B as an Assistant Scoutmaster.
 
 In 2019, the Troop Committee created the Bob Gabage Memorial Scout Award in his honor. Each year, the Troop 201’s Scoutmasters nominate Scouts who best exemplify the Scout Spirit and leadership within the Troop, with the final decision made by the Troop Committee.
 
