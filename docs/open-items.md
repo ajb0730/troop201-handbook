@@ -10,7 +10,6 @@ Issues found in review of the 2026.0 Word handbook. The 2026.1 conversion fixed 
 - An "Advancement Chairman" is mentioned but not on the roster.
 - Junior Assistant Scoutmaster, Historian, Librarian, Quartermaster are mentioned but not defined; Chaplain Aide and Outdoor Ethics Guide are missing.
 - Appendices are listed and the driver form "is in this packet", but no forms are in the handbook.
-- The Bob Gabage award list stops at 2024.
 - Stale "Scouts BSA" section in TOC no longer applies (TOC is now generated).
 
 ## Verify against current Scouting America policy
