@@ -26,17 +26,7 @@ In 2019, the Troop Committee created the Bob Gabage Memorial Scout Award in his 
 
 ## Bob Gabage Memorial Scout Award winners
 
-2019: Liam M.
-
-2020: Nathaniel B.
-
-2021: John B.
-
-2022: Julia L.
-
-2023: Joseph D.
-
-2024: Benjamin L.
+The winners of the Bob Gabage Memorial Scout Award, from 2019 to the present, are listed on the Troop’s website: [https://jenkintowntroop201.org/bob-gabage-memorial-scout-award](https://jenkintowntroop201.org/bob-gabage-memorial-scout-award).
 
 Also in 2019, the Troop Committee obtained permission from the Chartering Organization, Immaculate Conception BVM Church, to form a Girl Troop following the historic changes at Scouts BSA. Greg Lester took on duties as founding Scoutmaster with Stacey Wilson as Assistant Scoutmaster. The first Patrol formed with five members to create the Pink Fluffy Wolves Patrol. There was much rejoicing.
 
