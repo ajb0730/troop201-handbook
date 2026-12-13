@@ -18,9 +18,9 @@ Please return required completed forms promptly: The job of the volunteer who ke
 
 # Conduct and Discipline Policy
 
-Scouts should strive to uphold the principles in the Scout Oath and Scout Law that are presented in the Scout Handbook and explained in Chapter 24, “the Spirit of Scouting.” It is recognized that Scouting is a learning experience, and that mistakes will be made and unacceptable behavior will manifest itself from time to time. Scouts should, as much as possible, be given the opportunity to learn from their errors.
+Scouts should strive to uphold the principles in the Scout Oath and Scout Law that are presented and explained in the Scout Handbook. It is recognized that Scouting is a learning experience, and that mistakes will be made and unacceptable behavior will manifest itself from time to time. Scouts should, as much as possible, be given the opportunity to learn from their errors.
 
-Troop policy is not to insist on a rigid code of conduct, but to ensure a measure of orderliness and control that is necessary for: safety to troop members and others; assuring troop meeting goals are achieved; and creating a fun and learning experience for all participants.
+Troop policy is not to insist on a rigid code of conduct, but to ensure a measure of orderliness and control that is necessary for: safety to troop members and others; assuring troop meeting goals are achieved; and creating a fun and learning experience for all participants. The Troop will always try to help a Scout who makes a mistake, and expulsion is almost never an option.
 
 Fighting, cussing, hitting, harassing, or in any way causing harm or subjecting a Scout to harm is out of character with Scouting and is prohibited. Scouts in Troop 201 (and, similarly, any family members) must protect and respect church property as well as the property of the Troop and their fellow Scouts. Scouts are responsible for any damage or loss incurred.
 
@@ -66,8 +66,8 @@ Be advised that National Scout policy prohibits alcohol and/or drug use by ***an
 
 - Follow the Scout Laws and Oath.
 
-## Troop Mobile Phone Rules
-We understand you might want your Scout to carry a mobile phone. A smartphone can be a handy tool as a camera, a compass, or a reference source. However, a Scout is Courteous and must understand when it is appropriate to use one. In short, you can have your phone, but it cannot be a distraction from the activity for either yourself or others. During campouts or Troop meetings, we will generally ask Scouts to refrain from using their phones and to stow them away safely (such as in a leader’s car).
+## Cell Phone Policy
+Scouts and volunteers follow the Troop’s Cell Phone Policy, which is available at [https://jenkintowntroop201.org/documents](https://jenkintowntroop201.org/documents).
 
 ## Safety
 The primary responsibility of the adult volunteers of Troop 201 is for the safety of the Scouts, volunteers, and other participants in the program. Adult volunteers can and will remove people from Troop activities for unsafe behavior, including but not limited to inadequate attire or gear.
@@ -87,11 +87,13 @@ Jenkintown, PA
 
 **PART “A”**
 
-**IMMEDIATE EXPULSION FROM THE TROOP FOR VIOLATING THE FOLLOWING:**
+**A VIOLATION OF THE FOLLOWING IS VERY SERIOUS AND WILL BE REFERRED IMMEDIATELY TO THE SCOUTMASTER AND THE TROOP COMMITTEE CHAIR (IF EITHER IS THE VIOLATOR, TO THE OTHER ALONE), WHO WILL DECIDE THE RESPONSE WITH THE SCOUT AND THE SCOUT’S PARENTS OR, FOR AN ADULT, WITH THE TROOP COMMITTEE:**
 
-**No Member of the Troop may possess, use, consume any alcoholic beverage &/or illegal drug or have drug paraphernalia while on or at a Scouting event.**
+**No Member of the Troop may possess, distribute, transport, consume, or use any alcoholic beverage, illegal drug, or marijuana, or misuse any prescription medication, or have drug paraphernalia, while on or at a Scouting event. Medication prescribed for a Scout or leader and taken as directed is allowed.**
 
-**No Youth Member (under 18 years old) may possess or use any form of Tobacco product while on or at a Scouting event.**
+**No Youth Member (under 18 years old) may possess or use any tobacco or nicotine product, including e-cigarettes and vaping devices, while on or at a Scouting event.**
+
+**Adults may not use tobacco or vaping products at Scouting events except in a designated area away from all Scouts and other participants, and where the church or venue permits it. Adults may not allow any youth to use them or be present in that area.**
 
 **PART “B”**
 
@@ -111,10 +113,12 @@ Jenkintown, PA
 
 - **Retaliation** (due to the accusation of violating Part “A &/or B”)
 
-Any accusations regarding Part “A” must be made to the Scoutmaster or in the case that the Scoutmaster is the violator then to the Troop Committee Chair.
+Any accusations regarding Part “A” must be made to the Scoutmaster or the Troop Committee Chair.
 
-Any accusations regarding Part “B” maybe made to the Senior Patrol Leader &/or Assistants, &/or the Scoutmaster. At which time a Special Session of the PLC will be called with ONLY the Voting Members (Green Bars), the Scoutmaster, the Accused, & Accuser(s) in attendance. \[Judgments are at a minimum 1-month extension for Scout Spirit (+ cost of replacement – if required) up thru Expulsion from the Troop.\] Adult violators of Part “B” maybe reported to either the Scoutmaster or the Troop Committee Chair.
+Any accusations regarding Part “B” may be made to the Senior Patrol Leader, the Assistants, or the Scoutmaster, except accusations of physical injury or hazing (see below). At which time a Special Session of the Patrol Leaders’ Council (PLC) will be called with ONLY the voting members of the PLC, the Scoutmaster, the Accused, and the Accuser(s) in attendance. \[Responses may include a conversation with the Scoutmaster and the Scout’s parents, an apology, and repair or replacement cost where property was damaged or lost. Expulsion from the Troop is almost never an option. A Scout’s advancement is never delayed as a punishment.\] Adult violators of Part “B” may be reported to either the Scoutmaster or the Troop Committee Chair.
 
-**Accepted by SCOUT \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+Any accusation of physical injury or hazing must be reported to the Scoutmaster immediately, or to the Troop Committee Chair if the Scoutmaster is the accused. They will report suspected abuse as described in the Youth Protection Program section (911, law enforcement or ChildLine, and the Scout Executive), and the PLC will not hear the case until the Scoutmaster has done so.
 
+**Accepted by SCOUT / ADULT LEADER \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 
+**Accepted by PARENT/GUARDIAN (if SCOUT) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
