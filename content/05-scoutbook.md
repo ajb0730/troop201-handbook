@@ -4,7 +4,7 @@ The Troop uses an online tool called [Scoutbook](https://advancements.scouting.o
 
 ## Logging In
 
-Scoutbook shares a login with the My.Scouting.Org online portal. Parents may already have a username and password for this portal if you’ve taken Youth Protection training online (for Cub Scouts, for example). Try going to My.Scouting.Org and logging in, or using the “Forgot username / password?” link to recover your previous account. If you’ve never had an account, you can go to My.Scouting.Org and click the “Create Account” link. Parents may need the Membership Id for their Scout – you can ask one of the Scoutmasters or Committee Chair for this number.
+Scoutbook shares a login with the My.Scouting.Org online portal. Parents may already have a username and password for this portal if you’ve taken Youth Protection training online (for Cub Scouts, for example). Try going to My.Scouting.Org and logging in, or using the “Forgot username / password?” link to recover your previous account. If you’ve never had an account, you can go to My.Scouting.Org and click the “Create Account” link. Parents may need the Membership ID for their Scout – you can ask one of the Scoutmasters or Committee Chair for this number.
 
 Once parents have established a username and password with My.Scouting.Org, they should be able to use that same username and password on Scoutbook. If everything is set up correctly parents should see their Scout, including advancement progress.
 

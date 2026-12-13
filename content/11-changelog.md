@@ -2,6 +2,11 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.7
+
+- Copy edit: grammar, spelling and capitalization fixes throughout, and clearer wording in the introduction, troop meetings and the "Be prompt" item.
+- Aims and methods: Leadership Development and Personal Growth now match the Scouting America wording.
+
 ## 2026.6
 
 - Leadership paragraph: "guides him" changed to "guides them".

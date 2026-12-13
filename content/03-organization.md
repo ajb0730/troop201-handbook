@@ -8,7 +8,7 @@ Troop 201 is a Family Troop, meaning we accept all genders. On trips, we recogni
 
 ## Chartered Organization
 
-Every Troop is sponsored by an organization. The Chartered Organization for Troop 201 is Immaculate Conception BVM Church. **You do not need to be a member of the Church or be Catholic to be part of Troop 201**. The Chartered Organization shares our objectives for the Scouts and ensures that there is adequate, trained leadership. A Chartered Organization Representative acts as liaison between us and the Church.
+Every Troop is sponsored by an organization. The Chartered Organization for Troop 201 is [Immaculate Conception BVM Church](https://iccjenkintown.org). **You do not need to be a member of the Church or be Catholic to be part of Troop 201**. The Chartered Organization shares our objectives for the Scouts and ensures that there is adequate, trained leadership. A Chartered Organization Representative acts as liaison between us and the Church.
 
 ## Troop Committee
 
@@ -20,7 +20,7 @@ Except during designated weeks in July and August, the Troop normally meets year
 
 Changes to the meeting schedule will be announced as early as possible to allow for proper planning. The Troop usually does not meet if Jenkintown School District is off from school during a scheduled meeting night.
 
-The purposes of the meeting are to provide leadership opportunities for youth, and to plan outings and other troop activities. To enjoy lively games and competition along with providing experiences toward advancement and merit badge attainment. They will occasionally feature outside speakers on a variety of topics of interest and to reinforce the principles of Scouting.
+Meetings give youth leadership opportunities and a place to plan outings and other troop activities. They also include lively games and competition, and experiences toward advancement and merit badges. Meetings occasionally feature outside speakers to reinforce the principles of Scouting.
 
 ## Adult Leadership
 
@@ -34,9 +34,9 @@ The Troop is a group made up of several patrols. Each Patrol consists of a Patro
 
 ## Youth Leaders
 
-The Troop has many major leadership positions and positions of responsibility, outlined below, which gives every Scout an opportunity to help keep the troop in operation
+The Troop has many major leadership positions and positions of responsibility, outlined below, which give every Scout an opportunity to help keep the troop in operation.
 
-***The Senior Patrol Leader (SPL) is the youth leader of the entire Troop*** and is elected by popular vote of Scouts in the troop. The SPL is responsible to the Scoutmaster for the operation of all activities of the Troop involving the Scouts. The SPL runs the patrol leader’s council meeting and appoints, with the Scoutmaster’s advice and counsel, other troop youth leaders. The SPL election occurs each January. There are no pre-requisites for running for SPL, and each person running must give a speech to the Troop prior to voting. By tradition no one may serve as Senior Patrol Leader for more than two years.
+***The Senior Patrol Leader (SPL) is the youth leader of the entire Troop*** and is elected by popular vote of Scouts in the troop. The SPL is responsible to the Scoutmaster for the operation of all activities of the Troop involving the Scouts. The SPL runs the patrol leader’s council meeting and appoints, with the Scoutmaster’s advice and counsel, other troop youth leaders. The SPL election occurs each January. There are no prerequisites for running for SPL, and each person running must give a speech to the Troop prior to voting. By tradition no one may serve as Senior Patrol Leader for more than two years.
 
 ***The Patrol Leaders’ Council (PLC)*** is made up of the Senior Patrol Leader, Assistant Senior Patrol Leaders, Patrol Leaders, Scribe, Troop Guides and others invited by the SPL. Leadership positions are a commitment by the Scout to active service. The SPL, staff, and Patrol Leaders take on extra obligations. The PLC meets on the **{{plc_when}} in {{meeting_place}}.**
 
@@ -56,7 +56,7 @@ Learning to work with other members of a team is an important part of Scouting. 
 
 - **Troop Guide** – advisor and guide to the new Scout patrol.
 
-- **Troop Order of Arrow Representative** - represents the troop at OA meetings and communicates to the troop OA membership information from the lodge and chapter.
+- **Troop Order of the Arrow Representative** – represents the troop at OA meetings and communicates to the troop OA membership information from the lodge and chapter.
 
 - **Den Chief** – works with a Cub Scout den as a guide.
 
@@ -68,7 +68,7 @@ Learning to work with other members of a team is an important part of Scouting. 
 
 ## Troop Parents
 
-The role of the parent within Troop 201 is to be supportive of the Troop’s efforts and to provide an atmosphere for Scouts that is conducive to learning and to excel. Parents should try to:
+The role of the parent within Troop 201 is to be supportive of the Troop’s efforts and to provide an atmosphere for Scouts that is conducive to learning and excelling. Parents should try to:
 
 - **The Scout Handbook**. Read it to understand the purpose and methods of Scouting. Parents should try to attend an informal meeting led by the Troop Committee.
 
@@ -82,7 +82,7 @@ The role of the parent within Troop 201 is to be supportive of the Troop’s eff
 
   - **Website.** Troop 201 has a website, <https://www.JenkintownTroop201.org/>, where additional information is available. Please become familiar with the resources available on the Troop’s website.
 
-- **Be prompt.** Meet the deadlines for all required forms and fees associated with the Scouting program. (It makes the job of the volunteer who keeps track of all the necessary forms so much easier). It is essential in getting the youth registered for their programs of interest, to plan for adequate leadership and for the planning and purchasing of food and supplies. Delays could mean missing out on activities because space is no longer available.
+- **Be prompt.** Meet the deadlines for all required forms and fees associated with the Scouting program. Meeting deadlines makes the job of the volunteer who tracks the forms much easier. It is also essential for registering the youth, planning for adequate leadership, and planning and purchasing food and supplies. Delays could mean missing out on activities because space is no longer available.
 
 - **Sew.** Or teach your Scout to sew badges on the Scout uniform.
 
@@ -95,13 +95,13 @@ When we talk uniforms, we usually discuss two types:
 
 **Class A (dress uniform, field uniform):** An official beige Scout shirt, troop neckerchief and slide, merit badge sash\* (if owned), Order of the Arrow sash (if owned), green pants\*\* and/or shorts, belt, and green socks. Scouts may wear the uniform skirt, if they choose to.
 
-**Class B (activity uniform):** Any Troop 201 T-shirt or Council/District activities shirt, green pants, and official scout socks.
+**Class B (activity uniform):** Any Troop 201 T-shirt or Council/District activities shirt, green pants, and official Scout socks.
 
 Troop 201 requires Scouts to wear their Class A uniform shirt (but not neckerchiefs) at Troop meetings, except when announced otherwise. It is never inappropriate to wear a Class A uniform when in public.
 
 Scouts must wear their uniform shirts to and from all outings and their full uniforms at special events, including Boards of Review (with merit badge sash), Courts of Honor, Scout Sunday, Color Guards (Flag Ceremony), and other activities as specified by the Senior Patrol Leader.
 
-Troop 201 provides each Scout with a Neckerchief, Neckerchief slide, Scout Handbook, Rank badge and Badges of Leadership. Each year, we typically create a new Troop Class “B” T-shirt, which is included in dues, with additional shirts available at or near cost. The Troop does not re-issue lost items.
+Troop 201 provides each Scout with a neckerchief, neckerchief slide, Scout Handbook, rank badge and badges of leadership. Each year, we typically create a new Troop Class “B” T-shirt, which is included in dues, with additional shirts available at or near cost. The Troop does not re-issue lost items.
 
 The uniform and associated parts may be purchased at the following Scout Shops or on-line. It is also acceptable to wear secondhand uniforms in good repair. A Scout is thrifty, after all.
 

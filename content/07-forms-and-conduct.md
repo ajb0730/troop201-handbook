@@ -50,7 +50,7 @@ Be advised that National Scout policy prohibits alcohol and/or drug use by ***an
 
 ## Troop Outings Rules
 
-- Every Scout is expected to help set-up, maintain and tear down camp.
+- Every Scout is expected to help set up, maintain and tear down camp.
 
 - Every Scout is expected to fulfill their assigned Patrol Duties.
 

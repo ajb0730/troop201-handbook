@@ -58,11 +58,11 @@ Youth learn a great deal by watching how adults conduct themselves. Scout leader
 
 ### Personal Growth
 
-As Scouts plan their activities and progress toward their goals, they experience personal growth. The Good Turn concept is a major part of the personal growth method of Scouts BSA. Youth grow as they participate in community service projects and do Good Turns for others. Probably no device is as successful in developing a basis for personal growth as the daily Good Turn. The religious emblems program also is a large part of the personal growth method.
+As Scouts plan their activities and progress toward their goals, they experience personal growth. The Good Turn concept is a major part of the personal growth method of Scouts BSA. Youth grow as they participate in community service projects and do Good Turns for others. Probably no device is as successful in developing a basis for personal growth as the daily Good Turn. The religious emblems program also is a large part of the personal growth method. Frequent personal conferences with their Scoutmaster help each Scout to determine their growth toward Scouting’s aims.
 
 ### Leadership Development
 
-The Scouts BSA program encourages youth to learn and practice leadership skills. Every Scout can participate in both shared and total leadership situations. Understanding the concepts of leadership helps a youth accept the leadership role of others and guides them toward the citizenship aim of Scouting.
+The Scouts BSA program encourages youth to learn and practice leadership skills. Every Scout can participate in both shared and total leadership situations. Understanding the concepts of leadership and becoming a servant leader helps a Scout accept the leadership role of others and guides them towards participating citizenship and character development.
 
 ### Uniform
 

@@ -14,11 +14,11 @@ Unlike Cub Scouting, which emphasizes family adventures, Scouts BSA is a youth-l
 
 Your child will control the pace of their advancement. Some Scouts will want to race toward Eagle, while others will just want to enjoy the outdoors and time with their friends—the Troop will support Scouts however they want to approach Scouting.
 
-The purpose of the Troop is to enable young people to enjoy and benefit from the major aims of the national Scouting program, as outlined in the Scout Handbook. The Troop's goal is to encourage youth development in leadership, responsibility, to learn and practice beneficial life skills through public service and a wide variety of activities that are enjoyable. Troop 201 is a Scout-run troop.
+The purpose of the Troop is to enable young people to enjoy and benefit from the major aims of the national Scouting program, as outlined in the Scout Handbook. The Troop's goal is to encourage youth development in leadership and responsibility, and to help Scouts learn and practice life skills through public service and a wide variety of enjoyable activities. Troop 201 is a Scout-run troop.
 
 We are a welcoming and inclusive Troop: Scouts of all races, religions, nationalities, gender identities, and disabilities can join and participate fully. We use traditional gendered terms within this document, but please understand we mean that to be inclusive of all forms of expression.
 
-Troop 201 invites every Scout to join our fellowship for friendship, fun and adventure, and to grow in the spirit of Scouting. Reading this will help you understand how your child can progress through the ranks with your help. It will help you understand how you can help the Troop by being a volunteer.
+Troop 201 invites every Scout to join our fellowship for friendship, fun and adventure, and to grow in the spirit of Scouting. Reading this handbook will help you understand how your child can progress through the ranks with your help, and how you can help the Troop as a volunteer.
 
 # Meet Troop 201 Adult Leaders
 
