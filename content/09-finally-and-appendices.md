@@ -37,7 +37,8 @@ See the [Weekend Packing List](https://jenkintowntroop201.org/s/Packing-List-Wee
 
 ### Prohibited items
 
-- Firearms and ammunition
+- Firearms, BB guns, airsoft guns, paintball guns, and ammunition
+- Slingshots and similar projectile launchers
 - Fireworks and explosives
 - Fixed-blade (sheath) knives
 - Alcohol, illegal drugs, and tobacco or vaping products (see the Code of Conduct for exceptions)

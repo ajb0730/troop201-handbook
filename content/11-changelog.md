@@ -2,6 +2,10 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.11
+
+- Prohibited items: added BB guns, airsoft guns, paintball guns, slingshots and similar projectile launchers.
+
 ## 2026.10
 
 - What to bring on a campout: replaced the packing and do-not-bring lists with a link to the Weekend Packing List on the Troop website.
