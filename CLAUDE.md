@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Markdown source for the Troop 201 (Jenkintown, PA) *Handbook for Parents and Scouts*, built to a standalone HTML site and a PDF. Design decisions are in `docs/design.md`; unresolved content issues are in `docs/open-items.md`.
+Markdown source for the Troop 201 (Jenkintown, PA) *Handbook for Parents and Scouts*, built to a standalone HTML site and a PDF. Design decisions are in `docs/design.md`. Outstanding content work is tracked as GitHub issues (labels: priority `P0-critical` to `P3-low`, plus `content`, `policy-check`, `typo`, `decision`, `assets`, `publishing`); `docs/open-items.md` is the original list the issues were made from, kept for reference. The original Word handbook and old copies stay in Dropbox (`~/Library/CloudStorage/Dropbox/Scouts/Troop Committee/Handbook`), where `CLAUDE.md` describes them.
 
 ## Build
 
@@ -25,6 +25,13 @@ Requires `pandoc`, `weasyprint`, and python3 with PyYAML.
 
 Bump `version` in `data.yml` (`year.revision`) and add a matching `## <version>` entry at the top of `content/11-changelog.md`; the build fails if they disagree.
 
+## Workflow and publishing
+
+- `main` is protected by rulesets (`protect-main`, `protect-release-tags`): no direct pushes, force-pushes or deletion; changes land by PR with the `build` check passing and one approval from the code owner (`.github/CODEOWNERS`, `@ajb0730`). The owner can bypass the approval requirement on their own PRs only (not direct pushes). `v*` tags can't be moved or deleted.
+- Work on a branch, open a PR with `gh-as ajb0730 pr create`, and let the owner approve or merge. Never push to `main`.
+- `.github/workflows/ci.yml`: `build` runs on every PR and push; `release` runs on push to `main` only when repository variable `PUBLISH` is `true` and `v<version>` (from `data.yml`) has no tag yet. It tags, creates a GitHub Release with the PDF and the changelog notes, and deploys GitHub Pages at `handbook.jenkintowntroop201.org` (DNS CNAME `handbook` to `ajb0730.github.io`, set in Squarespace). `PUBLISH` is not set yet, so nothing is published; see the publishing issue.
+- Shell: this machine runs the Bash tool under Homebrew bash (`CLAUDE_CODE_SHELL` in `~/.claude/settings.json`).
+
 ## Images: exception to the global image rule
 
 The user's global rule forbids sending images off this computer. For this repository only, the user has approved exactly this: image files inside this repo (checked out under `~/src/ajb0730/troop201-handbook/`, including `images/`) may be viewed with Read, analyzed, edited and processed, including by subagents. Images anywhere else, including the original handbook and old copies in Dropbox, remain covered by the global rule and need per-instance approval. Do not upload images to any hosted service other than this repo's own GitHub Pages and Releases.
@@ -35,3 +42,7 @@ The user's global rule forbids sending images off this computer. For this reposi
 - Adult names, former/deceased leaders, the Venmo link and the informal tone of the history are approved for publication.
 - Do not commit the original Word handbook or the old copies; they contain full youth names.
 - Commits use the identity in `~/.gitconfig-ajb0730` (applies under `~/src/ajb0730/`); run `gh` as that account with `gh-as ajb0730 ...`.
+
+## Keeping this file current
+
+CLAUDE.md is part of the repo. Whenever a change alters what is documented here (build commands, structure, workflow, rulesets, labels, approved rules, accounts, deployment), update CLAUDE.md in the same PR, and update the Dropbox `CLAUDE.md` pointer if the repo location, owner or purpose changes. Do not leave it stale; a PR that changes behavior without updating this file is incomplete.
