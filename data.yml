@@ -1,6 +1,6 @@
 # Facts that appear in several places. Edit here; content files reference them as {{key}}.
 # Bump on every release and add a matching entry at the top of content/11-changelog.md.
-version: "2026.12"
+version: "2026.13"
 
 scoutmaster: Joshua Jackson
 assistant_scoutmasters: Cristian Pardo, Jessica Barnett, Scott Migliori, Jennifer Migliori
