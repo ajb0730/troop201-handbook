@@ -9,7 +9,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 - Two former committee members, shown struck through in 2026.0, are removed from the committee list.
 - Added a version number and this changelog.
 - Youth Protection section updated to current Scouting America policy: two-deep leadership, separate accommodations, one-on-one contact and digital communication, privacy, hazing, discipline, reporting (911, ChildLine, Scout Executive, Scouts First Helpline), and the parent's guide booklet.
-- Code of Conduct: tobacco and vaping (youth and adults), alcohol and controlled substances (including marijuana), "immediate expulsion" removed, Part B responses no longer delay advancement, "Green Bars" and "Chapter 24" references removed, and parent/guardian and adult leader signature lines added.
+- Code of Conduct: tobacco and vaping (youth, plus adults only in a designated area away from participants), alcohol, drugs and marijuana (prescribed medication taken as directed is allowed), Part A no longer means "immediate expulsion" and is referred to the Scoutmaster and Troop Committee Chair, Part B responses are a conversation, apology and repair or replacement cost with expulsion almost never an option and no advancement delay, "Green Bars" and "Chapter 24" references removed, and parent/guardian and adult leader signature lines added.
 - Code of Conduct: accusations of physical injury or hazing must also be reported to the Scoutmaster immediately.
 - Mobile Phone Rules section replaced with a reference to the Troop's Cell Phone Policy, and cell phones removed from the campout "Do Not Bring" list to match it.
 
