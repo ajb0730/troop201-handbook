@@ -48,7 +48,7 @@ jobs:
       - name: Read version and check for existing tag
         id: v
         run: |
-          VER=$(python3 -c "import yaml;print(yaml.safe_load(open('data.yml'))['version'])" 2>/dev/null || pip install -q pyyaml && python3 -c "import yaml;print(yaml.safe_load(open('data.yml'))['version'])")
+          VER=$(python3 -c "import yaml;print(yaml.safe_load(open('data.yml'))['version'])")
           echo "version=$VER" >> "$GITHUB_OUTPUT"
           if git ls-remote --exit-code --tags origin "refs/tags/v$VER" >/dev/null 2>&1; then
             echo "new=false" >> "$GITHUB_OUTPUT"
