@@ -5,7 +5,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 ## 2026.10
 
 - What to bring on a campout: replaced the packing and do-not-bring lists with a link to the Weekend Packing List on the Troop website.
-- Added a list of prohibited items (firearms and ammunition, fireworks and explosives, fixed-blade knives, alcohol, drugs, tobacco and vaping) and a note that the Troop is not responsible for expensive or sentimental items.
+- Added a list of prohibited items (firearms and ammunition, fireworks and explosives, fixed-blade knives, alcohol, illegal drugs, tobacco and vaping) and a note that the Troop is not responsible for expensive or sentimental items.
 
 ## 2026.9
 

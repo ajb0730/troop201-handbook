@@ -40,8 +40,8 @@ See the [Weekend Packing List](https://jenkintowntroop201.org/s/Packing-List-Wee
 - Firearms and ammunition
 - Fireworks and explosives
 - Fixed-blade (sheath) knives
-- Alcohol, drugs, tobacco and vaping products (see the Code of Conduct)
+- Alcohol, illegal drugs, and tobacco or vaping products (see the Code of Conduct for exceptions)
 
 ### Valuables
 
-The Troop is not responsible for lost, damaged or stolen items, especially expensive or sentimental ones, including but not limited to electronics and jewelry. Please leave them at home.
+The Troop is not responsible for lost, damaged or stolen items, especially expensive or sentimental ones, including but not limited to electronics and jewelry.
