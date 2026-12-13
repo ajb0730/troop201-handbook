@@ -4,7 +4,7 @@
 
 Source for the *Handbook for Parents and Scouts* of ScoutsBSA Troop 201 (Jenkintown, PA).
 
-**Status:** converted to Markdown (version 2026.1). See [docs/design.md](docs/design.md) for design decisions and [docs/open-items.md](docs/open-items.md) for content issues.
+**Status:** converted to Markdown (version 2026.1). See [docs/design.md](docs/design.md) for design decisions and the [GitHub issues](../../issues) for outstanding content work.
 
 Goal: plain-text (Markdown) source that builds to a PDF and to web HTML, published automatically.
 

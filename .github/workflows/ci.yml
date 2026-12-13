@@ -23,6 +23,8 @@ jobs:
       - name: Sanity checks
         run: |
           test "$(grep -c '{{' dist/handbook.md)" = 0
+          test "$(grep -c 'images/jenkintown' dist/site/index.html)" = 0
+          test "$(grep -c 'data:image/png' dist/site/index.html)" -ge 1
           test "$(pdfinfo dist/site/handbook.pdf | awk '/Pages/{print $2}')" -gt 10 || sudo apt-get install -y -q poppler-utils
       - uses: actions/upload-pages-artifact@v3
         with:

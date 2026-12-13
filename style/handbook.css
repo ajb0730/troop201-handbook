@@ -6,7 +6,7 @@ td, th { border: 1px solid #bbb; padding: .3em .6em; vertical-align: top; }
 header#title-block-header h1 { border: 0; font-size: 2em; text-align: center; }
 header#title-block-header .subtitle { text-align: center; font-size: 1.4em; margin: .2em 0; }
 header#title-block-header .date { text-align: center; color: #555; }
-.cover-logo { background: #1a3a6b; text-align: center; padding: 1.2em 0; margin-bottom: 1em; }
+.cover-logo { background: #0b1a33; text-align: center; padding: 1.2em 0; margin-bottom: 1em; }
 .cover-logo img { width: 22em; max-width: 90%; height: auto; }
 nav#TOC ul { list-style: none; padding-left: 1.2em; }
 @media print {

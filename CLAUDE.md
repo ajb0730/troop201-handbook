@@ -12,13 +12,15 @@ Requires `pandoc`, `weasyprint`, and python3 with PyYAML.
 
 - `make`: builds `dist/site/index.html` and `dist/site/handbook.pdf` (`dist/` is git-ignored).
 - `make clean`: removes `dist/`.
-- No tests. Check a build with `pdftotext dist/site/handbook.pdf -` and `grep -c '{{' dist/handbook.md` (must be 0).
+- No tests. Check a build with `pdftotext dist/site/handbook.pdf -` and `grep -c '{{' dist/handbook.md` (must be 0). Also check the cover logo is embedded: `grep -c 'images/jenkintown' dist/site/index.html` must be 0 and `grep -c 'data:image/png' dist/site/index.html` at least 1. Run `make` from the repo root.
 
 ## Structure
 
 - `content/NN-*.md`: sections, concatenated in filename order by `build/render.py`.
 - `data.yml`: facts that appear in more than one place (roster, meeting times, dues, Venmo link, `version`). Content references them as `{{key}}`; the build fails on an undefined key. Add a new repeated fact here rather than retyping it.
 - `style/handbook.css`: web and print styling (page numbers, TOC leaders, page breaks before each `#` heading).
+- `build/cover.html`: cover logo, inserted before the body by the Makefile (`-B`); the logo file is `images/jenkintown-scouting-logo.png`.
+- `images/`: logo assets, embedded into the HTML at build time; see the image exception below for what may be done with them.
 - `Makefile`: pandoc (GFM to HTML), then weasyprint (HTML to PDF). The version appears on the cover and in the PDF footer.
 
 ## Releasing
