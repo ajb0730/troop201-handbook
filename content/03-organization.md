@@ -101,7 +101,7 @@ Troop 201 requires Scouts to wear their Class A uniform shirt (but not neckerchi
 
 Scouts must wear their uniform shirts to and from all outings and their full uniforms at special events, including Boards of Review (with merit badge sash), Courts of Honor, Scout Sunday, Color Guards (Flag Ceremony), and other activities as specified by the Senior Patrol Leader.
 
-Troop 201 provides each Scout with a Neckerchief, Neckerchief slide, Scout Handbook, Rank badge and Badges of Leadership. Each year, we typically create a new Troop Class “B” T-shirt, which is included in the cost of registration, with additional shirts available at or near cost. The Troop does not re-issue lost items.
+Troop 201 provides each Scout with a Neckerchief, Neckerchief slide, Scout Handbook, Rank badge and Badges of Leadership. Each year, we typically create a new Troop Class “B” T-shirt, which is included in dues, with additional shirts available at or near cost. The Troop does not re-issue lost items.
 
 The uniform and associated parts may be purchased at the following Scout Shops or on-line. It is also acceptable to wear secondhand uniforms in good repair. A Scout is thrifty, after all.
 

@@ -4,15 +4,15 @@ The annual collection of registration fees for the Scouts and Leaders is called 
 
 ## Annual Registration Fees
 
-How much does Scouts BSA cost? Troop 201 wants your Scouting adventure to cost as little as possible, however, there is no such thing as a free lunch. The annual fees for each Scout covers:
+How much does Scouts BSA cost? Troop 201 wants your Scouting adventure to cost as little as possible, however, there is no such thing as a free lunch. The annual registration fee for each Scout covers:
 
 - National Scouting America membership
 
 - Insurance from the local Council
 
-- Scout Life magazine (optional, but enjoyable)
-
 - Certain other fixed registration costs and budget items (for example, there’s a fee for each unit that is split across all Scouts)
+
+A subscription to Scout Life magazine is optional and is **not** included in the registration fee. Families who want it must ask ahead of time, and it costs an extra ${{scout_life_fee}}, paid along with the registration fee.
 
 Over the last few years, the fees charged by Scouting America and the local Council have been changing, and the Troop is forced to pass those costs along.
 
@@ -22,17 +22,19 @@ Over the last few years, the fees charged by Scouting America and the local Coun
 | 2021 | $100 |
 | 2022 | $115 |
 | 2023 | $120 |
-| 2024 | $83\* |
+| 2024 | $83 |
+| 2025 | $135 |
+| 2026 | ${{registration_fee}} |
+
+Each year shown is the start of that Scouting year; for example, 2026 is the 2026-2027 year.
 
 The annual fee for each Scout is collected at the start of the new Scout calendar which is the beginning of September. We ask all families try to have their registration fees paid by the end of October each year. Families will be notified by the troop of the fee collection and any other associated scouting fee(s) during the year. The Troop is continually advancing money for activities, equipment, awards and many other things. Therefore, it is essential that parents meet payment deadlines for all their Scout’s Troop obligations: dues, outing fees, camp fees and major outings payments.
-
-\*2024 was a special year as the national organization moved to charge registration directly to families instead of through units. Units still needed to register themselves and all adult volunteers. Troop 201 committee decided to include the adult and unit registration costs into the monthly dues and charge no registration from then on. However, the implementation of the system was postponed until 2025, which implied that units had to collect registration directly from families, nonetheless. Given that the cost of registering adults and the two troops are included in the monthly dues, families were charged just the cost of registering the scout ($83).
 
 The Cradle of Liberty Council currently has a Campership Program to help assist in the annual Scout summer camp program. Information and application forms can be found on the [Council’s Financial Assistance page](https://scoutingphilly.org/adventures/camping/camperships/) or obtained from the Scoutmaster.
 
 ## Dues
 
-Each Patrol collects ${{dues_monthly}} per month per Scout for {{dues_months}} months to help defray the cost of equipment purchase, repair and replacement; cabin and site rentals; rank patches, handbooks, neckerchiefs and other insignia; and other operating expenses of the Patrol and Troop, including (starting in 2024) the cost of registering the troop and adult volunteers. The total dues are capped at ${{dues_cap}} per Scout per season (September through June), and may be paid as you go, or in lump sum. Scouts that join a Patrol partway through a season only need to pay dues from that point forward. Scouts may be required to be current on dues prior to participating in outdoor activities.
+Each Patrol collects ${{dues_monthly}} per month per Scout for {{dues_months}} months to help defray the cost of equipment purchase, repair and replacement; cabin and site rentals; rank patches, handbooks, neckerchiefs and other insignia; the annual Troop Class “B” T-shirt; and other operating expenses of the Patrol and Troop. The total dues are capped at ${{dues_cap}} per Scout per season (September through June), and may be paid as you go, or in lump sum. Scouts that join a Patrol partway through a season only need to pay dues from that point forward. Scouts may be required to be current on dues prior to participating in outdoor activities.
 
 ## Fees for Outing / Activities
 
