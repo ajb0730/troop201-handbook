@@ -4,6 +4,8 @@ Welcome to Scouts BSA Troop 201!
 
 By becoming a parent of a Scout in Troop 201, you are setting your child out on the grand adventure of Scouting. This Handbook will tell you what Scouting is about, what you will be expected to do, and what it will cost. The following pages describe the organization of a Troop and the advancement pattern that your Scout will follow.
 
+A PDF copy of this handbook, matching the version on the website, is available at [https://handbook.jenkintowntroop201.org/handbook.pdf](https://handbook.jenkintowntroop201.org/handbook.pdf).
+
 Since 1910, these principles have been taught in an atmosphere of recreation and fun which allows young people to develop self-confidence, leadership and moral character. More and more people, trained as Scouts, are taking their places in today’s world as responsible adult leaders. Many who earned badges as Scouts hold important positions in government, business and industry.[^1] Famous Eagle Scouts include NBA champion Josh Hart, Pro Football Hall of Famer Tom Mack, a NASA astronaut, a state governor, a state chief justice, the co-founder of Riot Games, and the YouTube engineer Mark Rober.[^2] Many members of Congress have also been Scouts, but don’t let that discourage you.
 
 Scouting America is the largest youth-oriented organization in the United States. The organization changed its name from Boy Scouts of America to Scouting America in 2025 to reflect the growing trend toward inclusive mixed-gender programs. While the organization itself is known as Scouting America, the program you’ve joined is called Scouts BSA.
