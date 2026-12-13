@@ -26,7 +26,7 @@ From First Class to Eagle, a Scout demonstrates leadership, performing service p
 
 After completing the Life rank, Scouts will meet with one of the adult leaders in the troop where they will discuss ideas and suggestions for an Eagle Service Project. A “Life-to-Eagle” program is offered by the Washington District’s Advancement Committee. The Eagle project must conform to special guidelines that have been outlined by Scouting America. The Scoutmaster, troop Advancement Chairman, and a representative of the District Advancement Committee, as well as the benefiting organization, must approve the project in advance.
 
-When Scouts have reached the rank of First Class they are eligible for election by their peers into the Order of the Arrow (OA). The OA is Scouting's National Honor Society. It is a fellowship of honored Scouts and Scouters who promote scout camping and perform service to others.
+When Scouts have reached the rank of First Class and have camped at least 15 days and nights in the previous two years, they are eligible for election by their peers into the Order of the Arrow (OA). The OA is Scouting's National Honor Society. It is a fellowship of honored Scouts and Scouters who promote scout camping and perform service to others.
 
 To be considered for election, a youth must be a registered member of a unit, must have achieved the rank of First Class, must not have reached their 21st birthday, and must, while registered with a troop or team, have a minimum of 15 days and nights of Scout camping experience, including one (and only one) long term camping experience (6 days/5 nights) within the two years prior to the election.
 
