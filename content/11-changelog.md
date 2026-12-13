@@ -10,6 +10,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 - Added a version number and this changelog.
 - Youth Protection section updated to current Scouting America policy: two-deep leadership, separate accommodations, one-on-one contact and digital communication, privacy, hazing, discipline, reporting (911, ChildLine, Scout Executive, Scouts First Helpline), and the parent's guide booklet.
 - Code of Conduct: tobacco and vaping (youth and adults), alcohol and controlled substances (including marijuana), "immediate expulsion" removed, Part B responses no longer delay advancement, "Green Bars" and "Chapter 24" references removed, and parent/guardian and adult leader signature lines added.
+- Mobile Phone Rules section replaced with a reference to the Troop's Cell Phone Policy.
 
 ## 2026.0
 

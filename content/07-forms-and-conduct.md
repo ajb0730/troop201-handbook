@@ -67,7 +67,7 @@ Be advised that National Scout policy prohibits alcohol and/or drug use by ***an
 - Follow the Scout Laws and Oath.
 
 ## Troop Mobile Phone Rules
-We understand you might want your Scout to carry a mobile phone. A smartphone can be a handy tool as a camera, a compass, or a reference source. However, a Scout is Courteous and must understand when it is appropriate to use one. In short, you can have your phone, but it cannot be a distraction from the activity for either yourself or others. During campouts or Troop meetings, we will generally ask Scouts to refrain from using their phones and to stow them away safely (such as in a leader’s car).
+Scouts and volunteers follow the Troop’s Cell Phone Policy, which is available at [https://jenkintowntroop201.org/documents](https://jenkintowntroop201.org/documents).
 
 ## Safety
 The primary responsibility of the adult volunteers of Troop 201 is for the safety of the Scouts, volunteers, and other participants in the program. Adult volunteers can and will remove people from Troop activities for unsafe behavior, including but not limited to inadequate attire or gear.
