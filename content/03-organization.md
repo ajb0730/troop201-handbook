@@ -40,7 +40,7 @@ The Troop has many major leadership positions and positions of responsibility, o
 
 ***The Patrol Leaders’ Council (PLC)*** is made up of the Senior Patrol Leader, Assistant Senior Patrol Leaders, Patrol Leaders, Scribe, Troop Guides and others invited by the SPL. Leadership positions are a commitment by the Scout to active service. The SPL, staff, and Patrol Leaders take on extra obligations. The PLC meets on the **{{plc_when}} in {{meeting_place}}.**
 
-All advancement in rank above First Class requires satisfactory leadership service. A description of other youth leader positions can be found in detail in the Boy Scout Handbook.
+All advancement in rank above First Class requires satisfactory leadership service. A description of other youth leader positions can be found in detail in the Scout Handbook.
 
 Learning to work with other members of a team is an important part of Scouting. There are typically patrol reorganizations in March, as new Scouts join (bridging from Cub Scouting); and in September, at the start of a new program year.
 
@@ -78,7 +78,7 @@ The role of the parent within Troop 201 is to be supportive of the Troop’s eff
 
 - **Stay informed.** Be aware of the Troop program and annual calendar. Each week, the Scoutmaster will email the Troop (both parents and kids with email addresses) with an update on planned activities and other news.
 
-  - **Scoutbook.** Troop 201 uses Scoutbook, an online service provided by Scouts BSA, to track our Scouts’ progress through the ranks. Each child will be signed up as part of their registration, and parents can follow their advancement online.
+  - **Scoutbook.** Troop 201 uses Scoutbook, an online service provided by Scouting America, to track our Scouts’ progress through the ranks. Each child will be signed up as part of their registration, and parents can follow their advancement online.
 
   - **Website.** Troop 201 has a website, <https://www.JenkintownTroop201.org/>, where additional information is available. Please become familiar with the resources available on the Troop’s website.
 

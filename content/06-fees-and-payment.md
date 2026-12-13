@@ -6,7 +6,7 @@ The annual collection of registration fees for the Scouts and Leaders is called 
 
 How much does Scouts BSA cost? Troop 201 wants your Scouting adventure to cost as little as possible, however, there is no such thing as a free lunch. The annual fees for each Scout covers:
 
-- National BSA membership
+- National Scouting America membership
 
 - Insurance from the local Council
 
@@ -14,7 +14,7 @@ How much does Scouts BSA cost? Troop 201 wants your Scouting adventure to cost a
 
 - Certain other fixed registration costs and budget items (for example, there’s a fee for each unit that is split across all Scouts)
 
-Over the last few years, the fees charged by National BSA and the local Council have been changing, and the Troop is forced to pass those costs along.
+Over the last few years, the fees charged by Scouting America and the local Council have been changing, and the Troop is forced to pass those costs along.
 
 | Year | Fee |
 |---|---|
@@ -46,7 +46,7 @@ The Troop may require families to pre-pay a portion of the fees for an outing or
 Troop 201 typically has one or more fund-raising activities each year. We use these funds for the Troop’s operational budget, but a portion of the money raised by the Scout can be used to defray the cost of summer camp for that individual scout.
 
 ## Cradle of Liberty Fundraising
-Each year, our Council, Cradle of Liberty, operates a fundraising campaign to raise money for the Council operations. The Council is responsible for maintaining the Council camps, Council Camporees, as well as other Council activities, local BSA administration and local advertising. Contributions are voluntary, but the Washington District currently has a good record of support for this activity. Your Scouts directly benefit from the efforts of Cradle of Liberty employees and volunteers, so please consider donating when the time comes.
+Each year, our Council, Cradle of Liberty, operates a fundraising campaign to raise money for the Council operations. The Council is responsible for maintaining the Council camps, Council Camporees, as well as other Council activities, local Scouting America administration and local advertising. Contributions are voluntary, but the Washington District currently has a good record of support for this activity. Your Scouts directly benefit from the efforts of Cradle of Liberty employees and volunteers, so please consider donating when the time comes.
 
 ## Financial Aid
 
@@ -54,7 +54,7 @@ A Scouting family should never let money be an obstacle to participation in the 
 
 ## How to Pay
 
-- Check – payable to "ScoutsBSA Troop 201" (give it to any adult scout leader)
+- Check – payable to "Scouts BSA Troop 201" (give it to any adult scout leader)
 
 - Cash – put it in an envelope and give it to any adult scout leader
 

@@ -10,7 +10,7 @@ Once parents have established a username and password with My.Scouting.Org, they
 
 ## Mobile Access
 
-Search your phone’s App Store for “Scouting BSA”.
+Search your phone’s App Store for “Scouting”.
 
 ## Calendar
 

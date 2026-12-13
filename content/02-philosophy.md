@@ -1,18 +1,18 @@
 # How Scouting Works, Part 1: The Philosophy of Scouting
 
-ScoutsBSA Troop 201 is a program of the Boy Scouts of America as implemented by Immaculate Conception BVM Church. The following are based on, and more specific refinements of, the [Mission and Vision of Scouting America](https://www.scouting.org/legal/mission/):
+Scouts BSA Troop 201 is a program of Scouting America as implemented by Immaculate Conception BVM Church. The following are based on, and more specific refinements of, the [Mission and Vision of Scouting America](https://www.scouting.org/legal/mission/):
 
 ## Mission
 
-ScoutsBSA Troop 201 will help prepare the youth of Jenkintown and surrounding areas to make ethical and moral choices over their lifetimes by instilling in them the values of the Scout Oath and Law.
+Scouts BSA Troop 201 will help prepare the youth of Jenkintown and surrounding areas to make ethical and moral choices over their lifetimes by instilling in them the values of the Scout Oath and Law.
 
 ## Vision
 
-ScoutsBSA Troop 201 will help prepare the youth of Jenkintown and surrounding areas to become responsible citizens and leaders who are guided by the Scout Oath and Law.
+Scouts BSA Troop 201 will help prepare the youth of Jenkintown and surrounding areas to become responsible citizens and leaders who are guided by the Scout Oath and Law.
 
 ## Ideals of Scouting
 
-The ideals of ScoutsBSA are spelled out in the Scout Oath, the Scout Law, the Scout motto, and the Scout slogan. Scouts measure themselves against these ideals and continually try to improve. The goals are high and, as they reach them, Scouts have some control over what and who they become.
+The ideals of Scouts BSA are spelled out in the Scout Oath, the Scout Law, the Scout motto, and the Scout slogan. Scouts measure themselves against these ideals and continually try to improve. The goals are high and, as they reach them, Scouts have some control over what and who they become.
 
 ### Scout Oath
 
@@ -42,11 +42,11 @@ Scouts are organized into patrols. The patrol method gives Scouts an experience 
 
 ### Outdoor Programs
 
-ScoutsBSA is designed to take place outdoors. It is in the outdoor setting that Scouts share responsibilities and learn to live with one another. In the outdoors the skills and activities practiced at troop meetings come alive with purpose. Being close to nature helps Scouts gain an appreciation for the beauty of the world around us. The outdoors is the laboratory in which Scouts learn ecology and practice conservation of nature’s resources.
+Scouts BSA is designed to take place outdoors. It is in the outdoor setting that Scouts share responsibilities and learn to live with one another. In the outdoors the skills and activities practiced at troop meetings come alive with purpose. Being close to nature helps Scouts gain an appreciation for the beauty of the world around us. The outdoors is the laboratory in which Scouts learn ecology and practice conservation of nature’s resources.
 
 ### Advancements
 
-ScoutsBSA provides a series of surmountable obstacles and steps in overcoming them through the advancement method. A Scout plans their advancement and progresses at their own pace as they meet each challenge. Scouts are rewarded for each achievement, which helps them gain self-confidence. The steps in the advancement system help a Scout grow in self-reliance and in the ability to help others.
+Scouts BSA provides a series of surmountable obstacles and steps in overcoming them through the advancement method. A Scout plans their advancement and progresses at their own pace as they meet each challenge. Scouts are rewarded for each achievement, which helps them gain self-confidence. The steps in the advancement system help a Scout grow in self-reliance and in the ability to help others.
 
 ### Associating with Adults
 

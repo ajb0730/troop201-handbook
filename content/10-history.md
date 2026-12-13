@@ -38,7 +38,7 @@ In 2019, the Troop Committee created the Bob Gabage Memorial Scout Award in his 
 
 2024: Benjamin L.
 
-Also in 2019, the Troop Committee obtained permission from the Chartering Organization, Immaculate Conception BVM Church, to form a Girl Troop following the historic changes at ScoutsBSA. Greg Lester took on duties as founding Scoutmaster with Stacey Wilson as Assistant Scoutmaster. The first Patrol formed with five members to create the Pink Fluffy Wolves Patrol. There was much rejoicing.
+Also in 2019, the Troop Committee obtained permission from the Chartering Organization, Immaculate Conception BVM Church, to form a Girl Troop following the historic changes at Scouts BSA. Greg Lester took on duties as founding Scoutmaster with Stacey Wilson as Assistant Scoutmaster. The first Patrol formed with five members to create the Pink Fluffy Wolves Patrol. There was much rejoicing.
 
 In 2020, the Sea Scout Ship officially dissolved. Also, a Pandemic occurred, which put a huge damper on things and encouraged Troop 201 to look to the roots of Scouting in the Patrol Method. That year, Stacey Wilson was exiled to Ohio, and Jess Barnett took on duties as Assistant Scoutmaster of 201G and brains of the organization.
 
