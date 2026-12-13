@@ -11,6 +11,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 - Youth Protection section updated to current Scouting America policy: two-deep leadership, separate accommodations, one-on-one contact and digital communication, privacy, hazing, discipline, reporting (911, ChildLine, Scout Executive, Scouts First Helpline), and the parent's guide booklet.
 - Code of Conduct: tobacco and vaping (youth, plus adults only in a designated area away from participants), alcohol, drugs and marijuana (prescribed medication taken as directed is allowed), Part A no longer means "immediate expulsion" and is referred to the Scoutmaster and Troop Committee Chair, Part B responses are a conversation, apology and repair or replacement cost with expulsion almost never an option and no advancement delay, "Green Bars" and "Chapter 24" references removed, and parent/guardian and adult leader signature lines added.
 - Code of Conduct: accusations of physical injury or hazing must also be reported to the Scoutmaster immediately.
+- Consistency fixes: one council website and forms links (campership page, medical forms page), duplicate inclusive-Troop paragraph removed, one form of the church name (Immaculate Conception BVM Church), and consistent names for the program (Scouts BSA), organization (Scouting America) and handbook (Scout Handbook).
 - Mobile Phone Rules section replaced with a reference to the Troop's Cell Phone Policy, and cell phones removed from the campout "Do Not Bring" list to match it.
 
 ## 2026.0
