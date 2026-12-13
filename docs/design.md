@@ -26,8 +26,6 @@ Replace the single Word file with plain-text source that is easy to review and u
 ## Still open
 - GitHub Pages subdomain: DNS is managed in Squarespace, so the CNAME is added there. Subdomain name still to choose (e.g. `handbook.jenkintowntroop201.org`). Then add the Actions workflow and Pages setting.
 - Whether the troop moves Venmo to a business profile (committee decision, later; stay on the personal account for now).
-- Logos and appendix forms (see `docs/open-items.md`).
-- Content fixes from `docs/open-items.md`, as separate commits.
 
 ## Status
 - 2026.1: mechanical conversion done; builds to HTML and PDF with `make`. Version appears on the cover and in the footer; changelog is the last section.
