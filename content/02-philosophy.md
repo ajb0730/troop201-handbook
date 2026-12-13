@@ -62,7 +62,7 @@ As Scouts plan their activities and progress toward their goals, they experience
 
 ### Leadership Development
 
-The Scouts BSA program encourages youth to learn and practice leadership skills. Every Scout can participate in both shared and total leadership situations. Understanding the concepts of leadership helps a youth accept the leadership role of others and guides him toward the citizenship aim of Scouting.
+The Scouts BSA program encourages youth to learn and practice leadership skills. Every Scout can participate in both shared and total leadership situations. Understanding the concepts of leadership helps a youth accept the leadership role of others and guides them toward the citizenship aim of Scouting.
 
 ### Uniform
 
