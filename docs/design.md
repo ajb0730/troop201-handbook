@@ -7,11 +7,11 @@ Replace the single Word file with plain-text source that is easy to review and u
 - The troop website is Squarespace (classic builder). Per public docs, Squarespace has no API to create or edit page content (Commerce APIs only), so CI cannot push into a Squarespace page.
 - Public repo: GitHub Pages and standard Actions runners are free for public repos; Pages sites are 1 GB max, ~100 GB/month soft bandwidth; custom-workflow deploys are not subject to the 10 builds/hour soft cap.
 
-## Proposed approach
+## Approach
 - Source: Markdown, split into section files under `content/`; fees, meeting times and roster defined once and referenced.
-- Build: pandoc (Markdown to HTML) and WeasyPrint (HTML + CSS to PDF); `Makefile` with `pdf`, `web`, `all`.
-- Publish: GitHub Actions builds on push to `main` and deploys to GitHub Pages on a troop subdomain; the Squarespace site links to it. Fallback: paste the HTML into a Squarespace Code block.
-- Sequence: mechanical conversion first (checkable against the docx), content fixes as separate commits.
+- Build: pandoc (Markdown to HTML) and WeasyPrint (HTML + CSS to PDF); `make` builds `dist/site/index.html` and `dist/site/handbook.pdf`.
+- Publish: GitHub Actions builds every PR, and every merge to `main` deploys to GitHub Pages at `handbook.jenkintowntroop201.org`; the Squarespace site links to it. A merge that bumps `version` in `data.yml` also tags a release with the PDF attached.
+- History: the mechanical conversion from the Word file came first (checkable against the docx), then content fixes, reviewed one item at a time.
 
 ## Decisions (2026-12-13)
 1. **Layout:** section files under `content/`, concatenated by the build.
@@ -24,10 +24,10 @@ Replace the single Word file with plain-text source that is easy to review and u
    - The informal tone of the history section is kept.
 
 ## Still open
-- GitHub Pages subdomain: DNS is managed in Squarespace, so the CNAME is added there. Subdomain name still to choose (e.g. `handbook.jenkintowntroop201.org`). Then add the Actions workflow and Pages setting.
-- Whether the troop moves Venmo to a business profile (committee decision, later; stay on the personal account for now).
-- Logos and appendix forms (see `docs/open-items.md`).
-- Content fixes from `docs/open-items.md`, as separate commits.
+- Link the Squarespace site to the handbook (owner's step).
+- Whether the troop moves Venmo to a business profile (committee decision; stay on the personal account for now). Tracked in issue #12.
+- A new Troop Resource Survey form. Tracked in issue #23.
 
 ## Status
-- 2026.1: mechanical conversion done; builds to HTML and PDF with `make`. Version appears on the cover and in the footer; changelog is the last section.
+- The handbook is published and versioned; see the changelog (the last section of the handbook) for the current version and its history.
+- The conversion and the content review of the Word handbook are done. Outstanding work is tracked as GitHub issues.

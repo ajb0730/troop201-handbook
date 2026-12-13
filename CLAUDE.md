@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Markdown source for the Troop 201 (Jenkintown, PA) *Handbook for Parents and Scouts*, built to a standalone HTML site and a PDF. Design decisions are in `docs/design.md`. Outstanding content work is tracked as GitHub issues (labels: priority `P0-critical` to `P3-low`, plus `content`, `policy-check`, `typo`, `decision`, `assets`, `publishing`); `docs/open-items.md` is the original list the issues were made from, kept for reference. The original Word handbook and old copies stay in Dropbox (`~/Library/CloudStorage/Dropbox/Scouts/Troop Committee/Handbook`), where `CLAUDE.md` describes them.
+Markdown source for the Troop 201 (Jenkintown, PA) *Handbook for Parents and Scouts*, built to a standalone HTML site and a PDF. Design decisions are in `docs/design.md`. Outstanding content work is tracked as GitHub issues (labels: priority `P0-critical` to `P3-low`, plus `content`, `policy-check`, `typo`, `decision`, `assets`, `publishing`). The original Word handbook and old copies stay in Dropbox (`~/Library/CloudStorage/Dropbox/Scouts/Troop Committee/Handbook`), where `CLAUDE.md` describes them.
 
 ## Build
 
