@@ -34,3 +34,14 @@ Current Troop forms and policies are posted at [https://jenkintowntroop201.org/d
 ## What to bring on a campout
 
 See the [Weekend Packing List](https://jenkintowntroop201.org/s/Packing-List-Weekend.pdf) on the Troop website for what to bring and what to leave at home. It is kept up to date with the other forms and policies at [https://jenkintowntroop201.org/documents](https://jenkintowntroop201.org/documents).
+
+### Prohibited items
+
+- Firearms and ammunition
+- Fireworks and explosives
+- Fixed-blade (sheath) knives
+- Alcohol, drugs, tobacco and vaping products (see the Code of Conduct)
+
+### Valuables
+
+The Troop is not responsible for lost, damaged or stolen items, especially expensive or sentimental ones, including but not limited to electronics and jewelry. Please leave them at home.
