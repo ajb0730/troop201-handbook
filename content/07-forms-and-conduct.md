@@ -14,7 +14,7 @@ Drivers must submit forms which document current automobile insurance liability 
 
 Other special consent forms may be required for activities such as camping trips and activities the Troop holds. The permission slips for each activity request current medical information and authorization for treatment. All forms must be filled out as required or a Scout may not participate in the program.
 
-Please return required completed forms promptly: The job of the volunteer who keeps track of all of these necessary forms is so much easier when everyone helps by being prompt in returning them (e.g. medical and insurance forms).
+Please return required completed forms promptly, for example the medical and insurance forms.
 
 # Conduct and Discipline Policy
 
