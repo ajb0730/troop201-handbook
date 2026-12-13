@@ -2,6 +2,10 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.10
+
+- What to bring on a campout: replaced the packing and do-not-bring lists with a link to the Weekend Packing List on the Troop website.
+
 ## 2026.9
 
 - Troop Meetings: added the monthly schedule (regular meetings, Advancement Night, PLC meeting, fifth Wednesday) and the possible cafeteria location.
