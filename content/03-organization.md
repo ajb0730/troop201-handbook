@@ -55,7 +55,7 @@ Learning to work with other members of a team is an important part of Scouting. 
 
 ## Youth Leadership Positions
 
-- **Assistant Senior Patrol Leader** – fills in for the senior patrol leader. The assistant SPL is also responsible for training and giving direction to the quartermaster, scribe, troop historian, librarian, and instructors. **The Senior Patrol Leader appoints at least two Assistant Senior Patrol Leaders, and at least one of them must be a different gender identity from the SPL.**
+- **Assistant Senior Patrol Leader** – fills in for the senior patrol leader. The assistant SPL is also responsible for training and giving direction to the troop quartermaster, scribe, troop historian, librarian, and instructors. **The Senior Patrol Leader appoints at least two Assistant Senior Patrol Leaders, and at least one of them must be a different gender identity from the SPL.**
 
 - **Instructor** – teaches one or more advancement skills to troop members.
 
@@ -65,13 +65,25 @@ Learning to work with other members of a team is an important part of Scouting. 
 
 - **Troop Guide** – advisor and guide to the new Scout patrol.
 
+- **Junior Assistant Scoutmaster** – an older Scout (16 or 17) who serves as an assistant to the Scoutmaster.
+
 - **Troop Order of the Arrow Representative** – represents the troop at OA meetings and communicates to the troop OA membership information from the lodge and chapter.
 
 - **Den Chief** – works with a Cub Scout den as a guide.
 
-- **Patrol Quartermaster** – responsible for patrol supplies and equipment.
+- **Troop Quartermaster** – responsible for troop gear, including cleaning and organizing the troop trailer.
+
+- **Patrol Quartermaster** – responsible for patrol gear, such as the patrol box.
 
 - **Scribe** – records the PLC minutes and conducts any necessary correspondence.
+
+- **Troop Historian** – keeps the troop’s records and history, such as photos, scrapbooks and awards.
+
+- **Librarian** – looks after the troop’s books, merit badge booklets and other reference material.
+
+- **Chaplain Aide** – helps plan and lead the troop’s reflections and grace at meals and outings.
+
+- **Outdoor Ethics Guide** – teaches and promotes Leave No Trace and outdoor ethics.
 
 - **Webmaster** – adds photos and written content to the Troop’s website
 
