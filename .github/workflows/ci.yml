@@ -74,6 +74,5 @@ jobs:
           gh release create "v$VER" site-artifact/handbook.pdf#"Troop-201-Handbook-$VER.pdf" \
             --target "$GITHUB_SHA" --title "Handbook $VER" --notes-file notes.md
       - name: Deploy to GitHub Pages
-        if: steps.v.outputs.new == 'true'
         id: deploy
         uses: actions/deploy-pages@v4
