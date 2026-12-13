@@ -77,6 +77,8 @@ The Troop Committee and/or Scoutmasters may make and enforce reasonable policies
 ## Code of Conduct
 On the next page is the Troop 201 Code of Conduct. All Scouts and Adult Leaders may be required to read and sign the document. The document must be returned to the Scoutmaster.
 
+<div class="page-break"></div>
+
 **Troop 201**
 
 Jenkintown, PA
@@ -119,6 +121,10 @@ Any accusations regarding Part “B” may be made to the Senior Patrol Leader, 
 
 Any accusation of physical injury or hazing must be reported to the Scoutmaster immediately, or to the Troop Committee Chair if the Scoutmaster is the accused. They will report suspected abuse as described in the Youth Protection Program section (911, law enforcement or ChildLine, and the Scout Executive), and the PLC will not hear the case until the Scoutmaster has done so.
 
+<div class="signatures">
+
 **Accepted by SCOUT / ADULT LEADER \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 
 **Accepted by PARENT/GUARDIAN (if SCOUT) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+
+</div>
