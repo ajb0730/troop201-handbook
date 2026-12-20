@@ -132,7 +132,7 @@ The uniform and associated parts may be purchased at the following Scout Shops o
 
 | Valley Forge Scout Shop | Washington Crossing Council Scout Shop | Online |
 |---|---|---|
-| 901 E 8th Ave Ste 103 | 1 Scout Way | [Scoutstuff.org](http://www.scoutstuff.org) |
+| 901 E 8th Ave Ste 103 | 1 Scout Way | [Scoutshop.org](https://scoutshop.org) |
 | King of Prussia, PA 19406 | Doylestown, PA 18901 | |
 | 610-989-9626 | 215-348-7205 ext. 333 | |
 | <https://scoutingphilly.org/about/scoutshop/> | <https://www.wccscouting.org/scout-shop/> | |
