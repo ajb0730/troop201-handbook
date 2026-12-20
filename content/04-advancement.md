@@ -28,12 +28,6 @@ After completing the Life rank, Scouts will meet with one of the adult leaders i
 
 The ranks of Scouting and the requirements to advance through them are described in the Scout Handbook. Requirements for advancement include a conference with the Scoutmaster and a Board of Review.
 
-### Order of the Arrow
-
-When Scouts have reached the rank of First Class and have camped at least 15 days and nights in the previous two years, they are eligible for election by their peers into the Order of the Arrow (OA). The OA is Scouting's National Honor Society. It is a fellowship of honored Scouts and Scouters who promote scout camping and perform service to others.
-
-To be considered for election, a youth must be a registered member of a unit, must have achieved the rank of First Class, must not have reached their 21st birthday, and must, while registered with a troop or team, have a minimum of 15 days and nights of Scout camping experience, including one (and only one) long term camping experience (6 days/5 nights) within the two years prior to the election.
-
 ## Scoutmaster Conference
 
 A Scoutmaster conference is an informal discussion with the Scoutmaster about the standards the Scout has met. When Scouts have completed all requirements for the new rank, it is their responsibility to make an appointment for a Scoutmaster Conference. At the conference, the Scout and the Scoutmaster will talk about their work, growth in Scouting ideals, and goals for the future. The Scout does not have to complete the requirements for a rank in order to ask for a Scoutmaster conference. They may talk with the Scoutmaster at any time that is convenient to both. However, for a Scoutmaster conference to count toward rank advancement it must take place after all other requirements are complete, and before the Board of Review. At this required conference the Scoutmaster will also help the Scout determine whether they are ready to go before the Board of Review.
@@ -47,6 +41,12 @@ The purpose of the review is not to retest Scouts, but to ensure that they have 
 To appear before a Board of Review, Scouts should be in full Class “A” Uniform. At the beginning of the review they will be invited to be seated and introduced to the Board. Then they will have a conversation about the Scout’s experiences and their plans for Scouting.
 
 After passing the Board of Review, a Scout will be recognized in front of the troop as soon as possible. A Scout will be formally recognized for rank advancements and merit badges in front of family and friends during a ceremony at a Court of Honor.
+
+## Order of the Arrow
+
+When Scouts have reached the rank of First Class and have camped at least 15 days and nights in the previous two years, they are eligible for election by their peers into the Order of the Arrow (OA). The OA is Scouting's National Honor Society. It is a fellowship of honored Scouts and Scouters who promote scout camping and perform service to others.
+
+To be considered for election, a youth must be a registered member of a unit, must have achieved the rank of First Class, must not have reached their 21st birthday, and must, while registered with a troop or team, have a minimum of 15 days and nights of Scout camping experience, including one (and only one) long term camping experience (6 days/5 nights) within the two years prior to the election.
 
 ## Merit Badges
 
