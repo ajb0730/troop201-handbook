@@ -42,12 +42,6 @@ To appear before a Board of Review, Scouts should be in full Class “A” Unifo
 
 After passing the Board of Review, a Scout will be recognized in front of the troop as soon as possible. A Scout will be formally recognized for rank advancements and merit badges in front of family and friends during a ceremony at a Court of Honor.
 
-## Order of the Arrow
-
-When Scouts have reached the rank of First Class and have camped at least 15 days and nights in the previous two years, they are eligible for election by their peers into the Order of the Arrow (OA). The OA is Scouting's National Honor Society. It is a fellowship of honored Scouts and Scouters who promote scout camping and perform service to others.
-
-To be considered for election, a youth must be a registered member of a unit, must have achieved the rank of First Class, must not have reached their 21st birthday, and must, while registered with a troop or team, have a minimum of 15 days and nights of Scout camping experience, including one (and only one) long term camping experience (6 days/5 nights) within the two years prior to the election.
-
 ## Merit Badges
 
 The goal of [merit badges](https://www.scouting.org/skills/merit-badges/) is to expand a Scout’s areas of interest and to encourage the Scout to meet and work with adults in a chosen subject. Merit badges are earned by a Scout working with a registered merit badge counselor. Merit badge requirements are listed in merit badge booklets which can be purchased at Scout Shops or on-line at [www.scoutstuff.org](http://www.scoutstuff.org), however, you can also find details on the handy (unofficial) Scouting wiki: [http://meritbadge.org/wiki/index.php/Merit_Badges](http://meritbadge.org/wiki/index.php/Merit_Badges). The Troop does have a limited collection of merit badge booklets that the Scout can sign out and borrow.
@@ -65,6 +59,12 @@ Steps:
 Note: The Scout must go to a merit badge counselor with a “buddy” (a buddy can be another Scout, a parent, relative or friend). To find a merit badge counselor for the merit badge you want to see either the Scoutmaster or one of the Assistant Scoutmasters.
 
 Parents of Troop 201 Scouts can become Merit Badge Counselors. To register as a Merit Badge Counselor, you need to get an application form from the Scoutmaster. The prerequisite is experience and/or expertise in the subject matter, though there are plenty of merit badges where it’s easy to say you’re an expert. Youth Protection guidelines require that a Scout is never alone with an adult. Scouts must have another person with them at each meeting with the merit badge counselor. A parent or guardian who is a registered merit badge counselor may counsel their own child for no more than two merit badges. It is best to have several Scouts working on the merit badge along with your own. This policy is to prevent potential issues arising during the Eagle Scout Application Process with a parent signing off excessive merit badges for their Scout.
+
+## Order of the Arrow
+
+When Scouts have reached the rank of First Class and have camped at least 15 days and nights in the previous two years, they are eligible for election by their peers into the Order of the Arrow (OA). The OA is Scouting's National Honor Society. It is a fellowship of honored Scouts and Scouters who promote scout camping and perform service to others.
+
+To be considered for election, a youth must be a registered member of a unit, must have achieved the rank of First Class, must not have reached their 21st birthday, and must, while registered with a troop or team, have a minimum of 15 days and nights of Scout camping experience, including one (and only one) long term camping experience (6 days/5 nights) within the two years prior to the election.
 
 ## Court of Honor
 
