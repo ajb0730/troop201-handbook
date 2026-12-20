@@ -10,6 +10,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 - Troop Parents: reworded the Scout Handbook item; added Attend Parent Meetings under Stay informed.
 - Uniforms: the Scout Shops table no longer has lines between its content rows.
 - Advancement: the Order of the Arrow text is now its own section after Merit Badges; removed the sentence on who can sign off Tenderfoot through First Class requirements.
+- Merit Badges: booklets are available free online at scouting.org or in print from a Scout Shop; removed the unofficial wiki link.
 - Youth leadership: advancement to Star, Life and Eagle requires a position of responsibility, not "leadership service".
 
 ## 2026.14

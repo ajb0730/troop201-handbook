@@ -44,7 +44,7 @@ After passing the Board of Review, a Scout will be recognized in front of the tr
 
 ## Merit Badges
 
-The goal of [merit badges](https://www.scouting.org/skills/merit-badges/) is to expand a Scout’s areas of interest and to encourage the Scout to meet and work with adults in a chosen subject. Merit badges are earned by a Scout working with a registered merit badge counselor. Merit badge requirements are listed in merit badge booklets which can be purchased at Scout Shops or on-line at [www.scoutstuff.org](http://www.scoutstuff.org), however, you can also find details on the handy (unofficial) Scouting wiki: [http://meritbadge.org/wiki/index.php/Merit_Badges](http://meritbadge.org/wiki/index.php/Merit_Badges). The Troop does have a limited collection of merit badge booklets that the Scout can sign out and borrow.
+The goal of [merit badges](https://www.scouting.org/skills/merit-badges/) is to expand a Scout’s areas of interest and to encourage the Scout to meet and work with adults in a chosen subject. Merit badges are earned by a Scout working with a registered merit badge counselor. Merit badge requirements are listed in merit badge booklets which can be found for free online at <https://www.scouting.org/skills/merit-badges/>, or purchased in physical form from a Scout Shop (refer to the **Uniform** section for Scout Shop information). The Troop does have a limited collection of merit badge booklets that the Scout can sign out and borrow.
 
 Steps:
 
