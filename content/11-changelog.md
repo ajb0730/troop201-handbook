@@ -2,6 +2,10 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.15
+
+- Adult Leadership: made the Scoutmaster references singular.
+
 ## 2026.14
 
 - Forms and Policies: added the Family Resource Survey.
