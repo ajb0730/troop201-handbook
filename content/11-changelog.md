@@ -9,6 +9,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 - Instructor: reworded the position description.
 - Troop Parents: reworded the Scout Handbook item; added Attend Parent Meetings under Stay informed.
 - Uniforms: the Scout Shops table no longer has lines between its content rows.
+- Advancement: moved the paragraph on ranks and requirements ahead of the Order of the Arrow text and gave the Order of the Arrow its own heading; removed the sentence on who can sign off Tenderfoot through First Class requirements.
 - Youth leadership: advancement to Star, Life and Eagle requires a position of responsibility, not "leadership service".
 
 ## 2026.14
