@@ -121,7 +121,7 @@ When we talk uniforms, we usually discuss two types:
 - **Sashes:** You can only wear one sash at a time. When in doubt, ask.
 - **Green pants:** We realize the official pants do not fit everyone comfortably. Instead, we ask that you find comfortable olive-green pants or shorts that approximate the official color. When in doubt, feel free to ask. Everyone loves talking about pants.
 
-**Class B (activity uniform):** Any Troop 201 T-shirt or Council/District activities shirt, green pants, and official Scout socks.
+**Class B (activity uniform):** Any Troop 201 T-shirt or sweatshirt, or Council/District activities shirt, green pants, and official Scout socks.
 
 Troop 201 requires Scouts to wear their Class A uniform shirt (but not neckerchiefs) at Troop meetings, except when announced otherwise. It is never inappropriate to wear a Class A uniform when in public.
 

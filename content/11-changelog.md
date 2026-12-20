@@ -14,6 +14,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 - Board of Review: now composed of at least two Troop Committee members, and may include other adults from the community; removed the once-a-month and three-to-six wording.
 - Scout Stuff links now point to https://scoutshop.org.
 - Uniforms: the Sashes and Green pants notes are now bullets directly under the Class A description, without asterisk markers.
+- Uniforms: the Class B uniform now includes Troop 201 sweatshirts.
 - Youth leadership: advancement to Star, Life and Eagle requires a position of responsibility, not "leadership service".
 
 ## 2026.14
