@@ -18,6 +18,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 - Fees: the Scouting year note now gives its start and end dates (September 1 to August 31).
 - Code of Conduct: removed the brackets around the sentences on responses to Part "B" accusations.
 - Youth Protection: added the Scout Executive's phone number to the reporting instructions.
+- History: reworded the sentence on who nominates Scouts for the Bob Gabage Memorial Scout Award.
 - Youth leadership: advancement to Star, Life and Eagle requires a position of responsibility, not "leadership service".
 
 ## 2026.14
