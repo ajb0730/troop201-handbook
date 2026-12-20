@@ -34,7 +34,7 @@ A Scoutmaster conference is an informal discussion with the Scoutmaster about th
 
 ## Board of Review
 
-The Board of Review is the final step for advancing in rank. The Board of Review for all ranks, except Eagle Scout, is normally held once a month, and is composed of three to six registered members from the Troop Committee. The Eagle Scout Board of Review is arranged and conducted through the Washington District Advancement Committee.
+The Board of Review is the final step for advancing in rank. The Board of Review for all ranks, except Eagle Scout, is composed of at least two registered members from the Troop Committee, and may include other adults from the community. The Eagle Scout Board of Review is arranged and conducted through the Washington District Advancement Committee.
 
 The purpose of the review is not to retest Scouts, but to ensure that they have completed all the requirements; to determine the quality of their troop experience; and to encourage them to advance toward the next rank.
 

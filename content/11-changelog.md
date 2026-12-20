@@ -11,6 +11,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 - Uniforms: the Scout Shops table no longer has lines between its content rows.
 - Advancement: the Order of the Arrow text is now its own section after Merit Badges; removed the sentence on who can sign off Tenderfoot through First Class requirements.
 - Merit Badges: booklets are available free online at scouting.org or in print from a Scout Shop; removed the unofficial wiki link.
+- Board of Review: now composed of at least two Troop Committee members, and may include other adults from the community; removed the once-a-month and three-to-six wording.
 - Youth leadership: advancement to Star, Life and Eagle requires a position of responsibility, not "leadership service".
 
 ## 2026.14
