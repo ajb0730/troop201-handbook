@@ -19,6 +19,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 - Code of Conduct: removed the brackets around the sentences on responses to Part "B" accusations.
 - Youth Protection: added the Scout Executive's phone number to the reporting instructions.
 - History: reworded the sentence on who nominates Scouts for the Bob Gabage Memorial Scout Award.
+- Code of Conduct: the Troop Committee and/or the Scoutmaster (singular) may make and enforce safety policies.
 - Youth leadership: advancement to Star, Life and Eagle requires a position of responsibility, not "leadership service".
 
 ## 2026.14
