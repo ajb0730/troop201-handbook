@@ -16,6 +16,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 - Uniforms: the Sashes and Green pants notes are now bullets directly under the Class A description, without asterisk markers.
 - Uniforms: the Class B uniform now includes Troop 201 sweatshirts; the Scout Shops sentence now says "official uniform" and links "secondhand uniforms in good repair" to an eBay search.
 - Fees: the Scouting year note now gives its start and end dates (September 1 to August 31).
+- Code of Conduct: removed the brackets around the sentences on responses to Part "B" accusations.
 - Youth leadership: advancement to Star, Life and Eagle requires a position of responsibility, not "leadership service".
 
 ## 2026.14
