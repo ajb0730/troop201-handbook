@@ -3,6 +3,9 @@ h1, h2, h3 { font-family: Helvetica, Arial, "Liberation Sans", "DejaVu Sans", sa
 h1 { border-bottom: 2px solid #1a3a6b; padding-bottom: .2em; margin-top: 2em; }
 table { border-collapse: collapse; margin: 1em 0; }
 td, th { border: 1px solid #bbb; padding: .3em .6em; vertical-align: top; }
+.scout-shops td, .scout-shops th { border-top: 0; border-bottom: 0; }
+.scout-shops th { border-top: 1px solid #bbb; border-bottom: 1px solid #bbb; }
+.scout-shops tr:last-child td { border-bottom: 1px solid #bbb; }
 header#title-block-header h1 { border: 0; font-size: 2em; text-align: center; }
 header#title-block-header .subtitle { text-align: center; font-size: 1.4em; margin: .2em 0; }
 header#title-block-header .date { text-align: center; color: #555; }

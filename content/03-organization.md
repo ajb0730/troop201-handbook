@@ -128,12 +128,16 @@ Troop 201 provides each Scout with a neckerchief, neckerchief slide, Scout Handb
 
 The uniform and associated parts may be purchased at the following Scout Shops or on-line. It is also acceptable to wear secondhand uniforms in good repair. A Scout is thrifty, after all.
 
+<div class="scout-shops">
+
 | Valley Forge Scout Shop | Washington Crossing Council Scout Shop | Online |
 |---|---|---|
 | 901 E 8th Ave Ste 103 | 1 Scout Way | [Scoutstuff.org](http://www.scoutstuff.org) |
 | King of Prussia, PA 19406 | Doylestown, PA 18901 | |
 | 610-989-9626 | 215-348-7205 ext. 333 | |
 | <https://scoutingphilly.org/about/scoutshop/> | <https://www.wccscouting.org/scout-shop/> | |
+
+</div>
 
 \* **Sashes:** You can only wear one sash at a time. When in doubt, ask.
 \*\* **Green pants:** We realize the official pants do not fit everyone comfortably. Instead, we ask that you find comfortable olive-green pants or shorts that approximate the official color. When in doubt, feel free to ask. Everyone loves talking about pants.

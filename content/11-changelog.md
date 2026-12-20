@@ -8,6 +8,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 - Assistant Senior Patrol Leaders: the two-ASPL, mixed-gender arrangement is described as a Troop 201 tradition, not a rule.
 - Instructor: reworded the position description.
 - Troop Parents: reworded the Scout Handbook item; added Attend Parent Meetings under Stay informed.
+- Uniforms: the Scout Shops table no longer has lines between its content rows.
 - Youth leadership: advancement to Star, Life and Eagle requires a position of responsibility, not "leadership service".
 
 ## 2026.14
