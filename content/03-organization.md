@@ -33,9 +33,9 @@ Meetings give youth leadership opportunities and a place to plan outings and oth
 
 ## Adult Leadership
 
-Our Scoutmasters have responsibility for overseeing all Scouting activities and serve at the pleasure of the Troop Committee. It is their task to make sure that “it happens,” in a purposeful, safe manner, and accomplish the aims of Scouting. They are responsible for training leaders from amongst the Scouts and serve as advisors to the Patrol Leaders’ Council.
+Our Scoutmaster has responsibility for overseeing all Scouting activities and serves at the pleasure of the Troop Committee. It is the Scoutmaster’s task to make sure that “it happens,” in a purposeful, safe manner, and accomplish the aims of Scouting. The Scoutmaster is responsible for training leaders from amongst the Scouts and serves as an advisor to the Patrol Leaders’ Council.
 
-The Scoutmasters are assisted in their responsibility by Assistant Scoutmasters, Junior Assistant Scoutmasters and interested parents.
+The Scoutmaster is assisted in this responsibility by Assistant Scoutmasters, Junior Assistant Scoutmasters and interested parents.
 
 ## Patrol and Patrol Leaders
 
