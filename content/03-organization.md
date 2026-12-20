@@ -91,7 +91,7 @@ Learning to work with other members of a team is an important part of Scouting. 
 
 The role of the parent within Troop 201 is to be supportive of the Troop’s efforts and to provide an atmosphere for Scouts that is conducive to learning and excelling. Parents should try to:
 
-- **The Scout Handbook**. Read it to understand the purpose and methods of Scouting. Parents should try to attend an informal meeting led by the Troop Committee.
+- **Read the Scout Handbook**, to understand the purpose and methods of Scouting.
 
 - **Support.** Actively follow their Scout’s progress and offer encouragement. Show your Scout that their achievements matter by attending the Troop Courts of Honor for them and their friends.
 
@@ -102,6 +102,8 @@ The role of the parent within Troop 201 is to be supportive of the Troop’s eff
   - **Scoutbook.** Troop 201 uses Scoutbook, an online service provided by Scouting America, to track our Scouts’ progress through the ranks. Each child will be signed up as part of their registration, and parents can follow their advancement online.
 
   - **Website.** Troop 201 has a website, <https://www.JenkintownTroop201.org/>, where additional information is available. Please become familiar with the resources available on the Troop’s website.
+
+  - **Attend Parent Meetings** held occasionally by the Scoutmaster and/or Troop Committee to keep parents informed of important information.
 
 - **Be prompt.** Meet the deadlines for all required forms and fees associated with the Scouting program. Meeting deadlines makes the job of the volunteer who tracks the forms much easier. It is also essential for registering the youth, planning for adequate leadership, and planning and purchasing food and supplies. Delays could mean missing out on activities because space is no longer available.
 
