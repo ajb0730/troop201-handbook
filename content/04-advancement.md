@@ -26,11 +26,7 @@ From First Class to Eagle, a Scout demonstrates leadership, performing service p
 
 After completing the Life rank, Scouts will meet with one of the adult leaders in the troop where they will discuss ideas and suggestions for an Eagle Service Project. A “Life-to-Eagle” program is offered by the Washington District’s Advancement Committee. The Eagle project must conform to special guidelines that have been outlined by Scouting America. The Scoutmaster, the Troop Advancement Chair, and a representative of the District Advancement Committee, as well as the benefiting organization, must approve the project in advance.
 
-When Scouts have reached the rank of First Class and have camped at least 15 days and nights in the previous two years, they are eligible for election by their peers into the Order of the Arrow (OA). The OA is Scouting's National Honor Society. It is a fellowship of honored Scouts and Scouters who promote scout camping and perform service to others.
-
-To be considered for election, a youth must be a registered member of a unit, must have achieved the rank of First Class, must not have reached their 21st birthday, and must, while registered with a troop or team, have a minimum of 15 days and nights of Scout camping experience, including one (and only one) long term camping experience (6 days/5 nights) within the two years prior to the election.
-
-The ranks of Scouting and the requirements to advance through them are described in the Scout Handbook. Only the Troop Scoutmaster and the Assistant Scoutmasters can sign off on advancement requirements for the ranks of Tenderfoot through First Class. Other requirements for advancement include a conference with the Scoutmaster and a Board of Review.
+The ranks of Scouting and the requirements to advance through them are described in the Scout Handbook. Requirements for advancement include a conference with the Scoutmaster and a Board of Review.
 
 ## Scoutmaster Conference
 
@@ -38,7 +34,7 @@ A Scoutmaster conference is an informal discussion with the Scoutmaster about th
 
 ## Board of Review
 
-The Board of Review is the final step for advancing in rank. The Board of Review for all ranks, except Eagle Scout, is normally held once a month, and is composed of three to six registered members from the Troop Committee. The Eagle Scout Board of Review is arranged and conducted through the Washington District Advancement Committee.
+The Board of Review is the final step for advancing in rank. The Board of Review for all ranks, except Eagle Scout, is composed of at least two registered members from the Troop Committee, and may include other adults from the community. The Eagle Scout Board of Review is arranged and conducted through the Washington District Advancement Committee.
 
 The purpose of the review is not to retest Scouts, but to ensure that they have completed all the requirements; to determine the quality of their troop experience; and to encourage them to advance toward the next rank.
 
@@ -48,7 +44,7 @@ After passing the Board of Review, a Scout will be recognized in front of the tr
 
 ## Merit Badges
 
-The goal of [merit badges](https://www.scouting.org/skills/merit-badges/) is to expand a Scout’s areas of interest and to encourage the Scout to meet and work with adults in a chosen subject. Merit badges are earned by a Scout working with a registered merit badge counselor. Merit badge requirements are listed in merit badge booklets which can be purchased at Scout Shops or on-line at [www.scoutstuff.org](http://www.scoutstuff.org), however, you can also find details on the handy (unofficial) Scouting wiki: [http://meritbadge.org/wiki/index.php/Merit_Badges](http://meritbadge.org/wiki/index.php/Merit_Badges). The Troop does have a limited collection of merit badge booklets that the Scout can sign out and borrow.
+The goal of [merit badges](https://www.scouting.org/skills/merit-badges/) is to expand a Scout’s areas of interest and to encourage the Scout to meet and work with adults in a chosen subject. Merit badges are earned by a Scout working with a registered merit badge counselor. Merit badge requirements are listed in merit badge booklets which can be found for free online at <https://www.scouting.org/skills/merit-badges/>, or purchased in physical form from a Scout Shop (refer to the **Uniforms** section for Scout Shop information). The Troop does have a limited collection of merit badge booklets that the Scout can sign out and borrow.
 
 Steps:
 
@@ -63,6 +59,12 @@ Steps:
 Note: The Scout must go to a merit badge counselor with a “buddy” (a buddy can be another Scout, a parent, relative or friend). To find a merit badge counselor for the merit badge you want to see either the Scoutmaster or one of the Assistant Scoutmasters.
 
 Parents of Troop 201 Scouts can become Merit Badge Counselors. To register as a Merit Badge Counselor, you need to get an application form from the Scoutmaster. The prerequisite is experience and/or expertise in the subject matter, though there are plenty of merit badges where it’s easy to say you’re an expert. Youth Protection guidelines require that a Scout is never alone with an adult. Scouts must have another person with them at each meeting with the merit badge counselor. A parent or guardian who is a registered merit badge counselor may counsel their own child for no more than two merit badges. It is best to have several Scouts working on the merit badge along with your own. This policy is to prevent potential issues arising during the Eagle Scout Application Process with a parent signing off excessive merit badges for their Scout.
+
+## Order of the Arrow
+
+When Scouts have reached the rank of First Class and have camped at least 15 days and nights in the previous two years, they are eligible for election by their peers into the Order of the Arrow (OA). The OA is Scouting's National Honor Society. It is a fellowship of honored Scouts and Scouters who promote scout camping and perform service to others.
+
+To be considered for election, a youth must be a registered member of a unit, must have achieved the rank of First Class, must not have reached their 21st birthday, and must, while registered with a troop or team, have a minimum of 15 days and nights of Scout camping experience, including one (and only one) long term camping experience (6 days/5 nights) within the two years prior to the election.
 
 ## Court of Honor
 

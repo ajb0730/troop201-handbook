@@ -72,7 +72,7 @@ Scouts and volunteers follow the Troop’s Cell Phone Policy, which is available
 ## Safety
 The primary responsibility of the adult volunteers of Troop 201 is for the safety of the Scouts, volunteers, and other participants in the program. Adult volunteers can and will remove people from Troop activities for unsafe behavior, including but not limited to inadequate attire or gear.
 
-The Troop Committee and/or Scoutmasters may make and enforce reasonable policies designed for the safety of all participants and above and beyond those written out in this handbook. Once aware of them, everyone is expected to comply with all reasonable policies and work within the structures and procedures of the Troop to change those policies they don’t agree with.
+The Troop Committee and/or the Scoutmaster may make and enforce reasonable policies designed for the safety of all participants and above and beyond those written out in this handbook. Once aware of them, everyone is expected to comply with all reasonable policies and work within the structures and procedures of the Troop to change those policies they don’t agree with.
 
 ## Code of Conduct
 On the next page is the Troop 201 Code of Conduct. All Scouts and Adult Leaders may be required to read and sign the document. The document must be returned to the Scoutmaster.
@@ -117,7 +117,7 @@ Jenkintown, PA
 
 Any accusations regarding Part “A” must be made to the Scoutmaster or the Troop Committee Chair.
 
-Any accusations regarding Part “B” may be made to the Senior Patrol Leader, the Assistants, or the Scoutmaster, except accusations of physical injury or hazing (see below). At which time a Special Session of the Patrol Leaders’ Council (PLC) will be called with ONLY the voting members of the PLC, the Scoutmaster, the Accused, and the Accuser(s) in attendance. \[Responses may include a conversation with the Scoutmaster and the Scout’s parents, an apology, and repair or replacement cost where property was damaged or lost. Expulsion from the Troop is almost never an option. A Scout’s advancement is never delayed as a punishment.\] Adult violators of Part “B” may be reported to either the Scoutmaster or the Troop Committee Chair.
+Any accusations regarding Part “B” may be made to the Senior Patrol Leader, the Assistants, or the Scoutmaster, except accusations of physical injury or hazing (see below). At which time a Special Session of the Patrol Leaders’ Council (PLC) will be called with ONLY the voting members of the PLC, the Scoutmaster, the Accused, and the Accuser(s) in attendance. Responses may include a conversation with the Scoutmaster and the Scout’s parents, an apology, and repair or replacement cost where property was damaged or lost. Expulsion from the Troop is almost never an option. A Scout’s advancement is never delayed as a punishment. Adult violators of Part “B” may be reported to either the Scoutmaster or the Troop Committee Chair.
 
 Any accusation of physical injury or hazing must be reported to the Scoutmaster immediately, or to the Troop Committee Chair if the Scoutmaster is the accused. They will report suspected abuse as described in the Youth Protection Program section (911, law enforcement or ChildLine, and the Scout Executive), and the PLC will not hear the case until the Scoutmaster has done so.
 

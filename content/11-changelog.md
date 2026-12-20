@@ -2,6 +2,26 @@
 
 Version numbers are `year.revision`. The revision increases with each published change; the current version appears on the cover and in the footer of every page.
 
+## 2026.15
+
+- Adult Leadership: made the Scoutmaster references singular.
+- Assistant Senior Patrol Leaders: the two-ASPL, mixed-gender arrangement is described as a Troop 201 tradition, not a rule.
+- Instructor: reworded the position description.
+- Troop Parents: reworded the Scout Handbook item; added Attend Parent Meetings under Stay informed.
+- Uniforms: the Scout Shops table no longer has lines between its content rows.
+- Advancement: the Order of the Arrow text is now its own section after Merit Badges; removed the sentence on who can sign off Tenderfoot through First Class requirements.
+- Merit Badges: booklets are available free online at scouting.org or in print from a Scout Shop; removed the unofficial wiki link.
+- Board of Review: now composed of at least two Troop Committee members, and may include other adults from the community; removed the once-a-month and three-to-six wording.
+- Scout Stuff links now point to https://scoutshop.org.
+- Uniforms: the Sashes and Green pants notes are now bullets directly under the Class A description, without asterisk markers.
+- Uniforms: the Class B uniform now includes Troop 201 sweatshirts; the Scout Shops sentence now says "official uniform" and links "secondhand uniforms in good repair" to an eBay search.
+- Fees: the Scouting year note now gives its start and end dates (September 1 to August 31).
+- Code of Conduct: removed the brackets around the sentences on responses to Part "B" accusations.
+- Youth Protection: added the Scout Executive's phone number to the reporting instructions.
+- History: reworded the sentence on who nominates Scouts for the Bob Gabage Memorial Scout Award.
+- Code of Conduct: the Troop Committee and/or the Scoutmaster (singular) may make and enforce safety policies.
+- Youth leadership: advancement to Star, Life and Eagle requires a position of responsibility, not "leadership service".
+
 ## 2026.14
 
 - Forms and Policies: added the Family Resource Survey.

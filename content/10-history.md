@@ -22,7 +22,7 @@ The Troop as a Unit or individually has been active in participating in many pub
 
 Bob Gabage served Troop 201 and Sea Scout Ship 201 for many years. In January 2018 he moved from Scoutmaster to Troop Committee Chair, a role he held until his untimely passing in April 2018. Andrew Barnett joined the Troop in late 2015 as an Assistant Scoutmaster and took over as Scoutmaster from Bob in January 2018. Greg Lester later joined Troop 201 B as an Assistant Scoutmaster.
 
-In 2019, the Troop Committee created the Bob Gabage Memorial Scout Award in his honor. Each year, the Troop 201’s Scoutmasters nominate Scouts who best exemplify the Scout Spirit and leadership within the Troop, with the final decision made by the Troop Committee. The winners, from 2019 to the present, are listed on the [Troop’s website](https://jenkintowntroop201.org/bob-gabage-memorial-scout-award).
+In 2019, the Troop Committee created the Bob Gabage Memorial Scout Award in his honor. Each year the Scoutmasters of Troop 201 nominate Scouts who best exemplify the Scout Spirit and leadership within the Troop, with the final decision made by the Troop Committee. The winners, from 2019 to the present, are listed on the [Troop’s website](https://jenkintowntroop201.org/bob-gabage-memorial-scout-award).
 
 Also in 2019, the Troop Committee obtained permission from the Chartering Organization, Immaculate Conception BVM Church, to form a Girl Troop following the historic changes at Scouts BSA. Greg Lester took on duties as founding Scoutmaster with Stacey Wilson as Assistant Scoutmaster. The first Patrol formed with five members to create the Pink Fluffy Wolves Patrol. There was much rejoicing.
 

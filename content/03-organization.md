@@ -33,9 +33,9 @@ Meetings give youth leadership opportunities and a place to plan outings and oth
 
 ## Adult Leadership
 
-Our Scoutmasters have responsibility for overseeing all Scouting activities and serve at the pleasure of the Troop Committee. It is their task to make sure that “it happens,” in a purposeful, safe manner, and accomplish the aims of Scouting. They are responsible for training leaders from amongst the Scouts and serve as advisors to the Patrol Leaders’ Council.
+Our Scoutmaster has responsibility for overseeing all Scouting activities and serves at the pleasure of the Troop Committee. It is the Scoutmaster’s task to make sure that “it happens,” in a purposeful, safe manner, and accomplish the aims of Scouting. The Scoutmaster is responsible for training leaders from amongst the Scouts and serves as an advisor to the Patrol Leaders’ Council.
 
-The Scoutmasters are assisted in their responsibility by Assistant Scoutmasters, Junior Assistant Scoutmasters and interested parents.
+The Scoutmaster is assisted in this responsibility by Assistant Scoutmasters, Junior Assistant Scoutmasters and interested parents.
 
 ## Patrol and Patrol Leaders
 
@@ -49,15 +49,15 @@ The Troop has many major leadership positions and positions of responsibility, o
 
 ***The Patrol Leaders’ Council (PLC)*** is made up of the Senior Patrol Leader, Assistant Senior Patrol Leaders, Patrol Leaders, Scribe, Troop Guides and others invited by the SPL. Leadership positions are a commitment by the Scout to active service. The SPL, staff, and Patrol Leaders take on extra obligations. The PLC meets on the **{{plc_when}} in {{meeting_place}}.**
 
-All advancement in rank above First Class requires satisfactory leadership service. A description of other youth leader positions can be found in detail in the Scout Handbook.
+Advancement to Star, Life and Eagle requires serving in a position of responsibility for a set period of time. Descriptions of the youth positions that count can be found in the Scout Handbook.
 
 Learning to work with other members of a team is an important part of Scouting. There are typically patrol reorganizations in March, as new Scouts join (bridging from Cub Scouting); and in September, at the start of a new program year.
 
 ## Youth Leadership Positions
 
-- **Assistant Senior Patrol Leader** – fills in for the senior patrol leader. The assistant SPL is also responsible for training and giving direction to the troop quartermaster, scribe, troop historian, librarian, and instructors. **The Senior Patrol Leader appoints at least two Assistant Senior Patrol Leaders, and at least one of them must be of a different gender than the SPL.**
+- **Assistant Senior Patrol Leader** – fills in for the senior patrol leader. The assistant SPL is also responsible for training and giving direction to the troop quartermaster, scribe, troop historian, librarian, and instructors. **By tradition in Troop 201, the Senior Patrol Leader appoints at least two Assistant Senior Patrol Leaders, and at least one of them is of a different gender than the SPL.**
 
-- **Instructor** – teaches one or more advancement skills to troop members.
+- **Instructor** – specializes in one or more advancement skills and is responsible for teaching them to troop members.
 
 - **Patrol Leader** – leads the patrol and represents them on the patrol leaders’ council.
 
@@ -91,7 +91,7 @@ Learning to work with other members of a team is an important part of Scouting. 
 
 The role of the parent within Troop 201 is to be supportive of the Troop’s efforts and to provide an atmosphere for Scouts that is conducive to learning and excelling. Parents should try to:
 
-- **The Scout Handbook**. Read it to understand the purpose and methods of Scouting. Parents should try to attend an informal meeting led by the Troop Committee.
+- **Read the Scout Handbook**, to understand the purpose and methods of Scouting.
 
 - **Support.** Actively follow their Scout’s progress and offer encouragement. Show your Scout that their achievements matter by attending the Troop Courts of Honor for them and their friends.
 
@@ -102,6 +102,8 @@ The role of the parent within Troop 201 is to be supportive of the Troop’s eff
   - **Scoutbook.** Troop 201 uses Scoutbook, an online service provided by Scouting America, to track our Scouts’ progress through the ranks. Each child will be signed up as part of their registration, and parents can follow their advancement online.
 
   - **Website.** Troop 201 has a website, <https://www.JenkintownTroop201.org/>, where additional information is available. Please become familiar with the resources available on the Troop’s website.
+
+  - **Attend Parent Meetings** held occasionally by the Scoutmaster and/or Troop Committee to keep parents informed of important information.
 
 - **Be prompt.** Meet the deadlines for all required forms and fees associated with the Scouting program. Meeting deadlines makes the job of the volunteer who tracks the forms much easier. It is also essential for registering the youth, planning for adequate leadership, and planning and purchasing food and supplies. Delays could mean missing out on activities because space is no longer available.
 
@@ -114,9 +116,12 @@ We don’t make Scouts wear uniforms to hide the differences between them or rob
 
 When we talk uniforms, we usually discuss two types:
 
-**Class A (dress uniform, field uniform):** An official beige Scout shirt, troop neckerchief and slide, merit badge sash\* (if owned), Order of the Arrow sash (if owned), green pants\*\* and/or shorts, belt, and green socks. Scouts may wear the uniform skirt, if they choose to.
+**Class A (dress uniform, field uniform):** An official beige Scout shirt, troop neckerchief and slide, merit badge sash (if owned), Order of the Arrow sash (if owned), green pants and/or shorts, belt, and green socks. Scouts may wear the uniform skirt, if they choose to.
 
-**Class B (activity uniform):** Any Troop 201 T-shirt or Council/District activities shirt, green pants, and official Scout socks.
+- **Sashes:** You can only wear one sash at a time. When in doubt, ask.
+- **Green pants:** We realize the official pants do not fit everyone comfortably. Instead, we ask that you find comfortable olive-green pants or shorts that approximate the official color. When in doubt, feel free to ask. Everyone loves talking about pants.
+
+**Class B (activity uniform):** Any Troop 201 T-shirt or sweatshirt, or Council/District activities shirt, green pants, and official Scout socks.
 
 Troop 201 requires Scouts to wear their Class A uniform shirt (but not neckerchiefs) at Troop meetings, except when announced otherwise. It is never inappropriate to wear a Class A uniform when in public.
 
@@ -124,14 +129,15 @@ Scouts must wear their uniform shirts to and from all outings and their full uni
 
 Troop 201 provides each Scout with a neckerchief, neckerchief slide, Scout Handbook, rank badge and badges of leadership. Each year, we typically create a new Troop Class “B” T-shirt, which is included in dues, with additional shirts available at or near cost. The Troop does not re-issue lost items.
 
-The uniform and associated parts may be purchased at the following Scout Shops or on-line. It is also acceptable to wear secondhand uniforms in good repair. A Scout is thrifty, after all.
+The official uniform and associated parts may be purchased at the following Scout Shops or on-line. It is also acceptable to wear [secondhand uniforms in good repair](https://www.ebay.com/sch/i.html?_nkw=scout+uniform&_sacat=0). A Scout is thrifty, after all.
+
+<div class="scout-shops">
 
 | Valley Forge Scout Shop | Washington Crossing Council Scout Shop | Online |
 |---|---|---|
-| 901 E 8th Ave Ste 103 | 1 Scout Way | [Scoutstuff.org](http://www.scoutstuff.org) |
+| 901 E 8th Ave Ste 103 | 1 Scout Way | [Scoutshop.org](https://scoutshop.org) |
 | King of Prussia, PA 19406 | Doylestown, PA 18901 | |
 | 610-989-9626 | 215-348-7205 ext. 333 | |
 | <https://scoutingphilly.org/about/scoutshop/> | <https://www.wccscouting.org/scout-shop/> | |
 
-\* **Sashes:** You can only wear one sash at a time. When in doubt, ask.
-\*\* **Green pants:** We realize the official pants do not fit everyone comfortably. Instead, we ask that you find comfortable olive-green pants or shorts that approximate the official color. When in doubt, feel free to ask. Everyone loves talking about pants.
+</div>

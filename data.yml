@@ -1,6 +1,6 @@
 # Facts that appear in several places. Edit here; content files reference them as {{key}}.
 # Bump on every release and add a matching entry at the top of content/11-changelog.md.
-version: "2026.14"
+version: "2026.15"
 
 scoutmaster: Joshua Jackson
 assistant_scoutmasters: Cristian Pardo, Jessica Barnett, Scott Migliori, Jennifer Migliori
@@ -18,6 +18,7 @@ dues_months: 10
 dues_cap: 200
 venmo_url: https://account.venmo.com/u/Ursula-Ramirez
 childline_phone: 1-800-932-0313
+scout_executive_phone: 484-654-9249
 scouts_first_helpline: 1-844-SCOUTS1 (1-844-726-8871)
 registration_fee: 135
 scout_life_fee: 15

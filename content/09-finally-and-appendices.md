@@ -28,7 +28,7 @@ Current Troop forms and policies are posted at [https://jenkintowntroop201.org/d
 
 [www.scouting.org](http://www.scouting.org) National Scouting website
 
-[www.scoutstuff.org](http://www.scoutstuff.org) Scouting store
+[scoutshop.org](https://scoutshop.org) Scouting store
 
 [www.usscouts.com](http://www.usscouts.com) Scouting information
 

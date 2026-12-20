@@ -26,7 +26,7 @@ Over the last few years, the fees charged by Scouting America and the local Coun
 | 2025 | $135 |
 | 2026 | ${{registration_fee}} |
 
-Each year shown is the start of that Scouting year; for example, 2026 is the 2026-2027 year.
+Each year shown is the start of that Scouting year; for example, 2026 is the 2026-2027 year and runs from September 1, 2026 to August 31, 2027.
 
 The annual fee for each Scout is collected at the start of the new Scout calendar which is the beginning of September. We ask all families to try to have their registration fees paid by the end of October each year. Families will be notified by the troop of the fee collection and any other associated scouting fee(s) during the year. The Troop is continually advancing money for activities, equipment, awards and many other things. Therefore, it is essential that parents meet payment deadlines for all their Scout’s Troop obligations: dues, outing fees, camp fees and major outings payments.
 
