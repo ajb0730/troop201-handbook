@@ -6,6 +6,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 
 - Adult Leadership: made the Scoutmaster references singular.
 - Assistant Senior Patrol Leaders: the two-ASPL, mixed-gender arrangement is described as a Troop 201 tradition, not a rule.
+- Instructor: reworded the position description.
 - Youth leadership: advancement to Star, Life and Eagle requires a position of responsibility, not "leadership service".
 
 ## 2026.14

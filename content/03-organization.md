@@ -57,7 +57,7 @@ Learning to work with other members of a team is an important part of Scouting. 
 
 - **Assistant Senior Patrol Leader** – fills in for the senior patrol leader. The assistant SPL is also responsible for training and giving direction to the troop quartermaster, scribe, troop historian, librarian, and instructors. **By tradition in Troop 201, the Senior Patrol Leader appoints at least two Assistant Senior Patrol Leaders, and at least one of them is of a different gender than the SPL.**
 
-- **Instructor** – teaches one or more advancement skills to troop members.
+- **Instructor** – specializes in one or more advancement skills and is responsible for teaching them to troop members.
 
 - **Patrol Leader** – leads the patrol and represents them on the patrol leaders’ council.
 
