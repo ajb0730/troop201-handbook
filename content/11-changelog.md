@@ -5,6 +5,7 @@ Version numbers are `year.revision`. The revision increases with each published 
 ## 2026.15
 
 - Adult Leadership: made the Scoutmaster references singular.
+- Youth leadership: advancement to Star, Life and Eagle requires a position of responsibility, not "leadership service".
 
 ## 2026.14
 

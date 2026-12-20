@@ -49,7 +49,7 @@ The Troop has many major leadership positions and positions of responsibility, o
 
 ***The Patrol Leaders’ Council (PLC)*** is made up of the Senior Patrol Leader, Assistant Senior Patrol Leaders, Patrol Leaders, Scribe, Troop Guides and others invited by the SPL. Leadership positions are a commitment by the Scout to active service. The SPL, staff, and Patrol Leaders take on extra obligations. The PLC meets on the **{{plc_when}} in {{meeting_place}}.**
 
-All advancement in rank above First Class requires satisfactory leadership service. A description of other youth leader positions can be found in detail in the Scout Handbook.
+Advancement to Star, Life and Eagle requires serving in a position of responsibility for a set period of time. Descriptions of the youth positions that count can be found in the Scout Handbook.
 
 Learning to work with other members of a team is an important part of Scouting. There are typically patrol reorganizations in March, as new Scouts join (bridging from Cub Scouting); and in September, at the start of a new program year.
 
