@@ -116,10 +116,10 @@ We don’t make Scouts wear uniforms to hide the differences between them or rob
 
 When we talk uniforms, we usually discuss two types:
 
-**Class A (dress uniform, field uniform):** An official beige Scout shirt, troop neckerchief and slide, merit badge sash\* (if owned), Order of the Arrow sash (if owned), green pants\*\* and/or shorts, belt, and green socks. Scouts may wear the uniform skirt, if they choose to.
+**Class A (dress uniform, field uniform):** An official beige Scout shirt, troop neckerchief and slide, merit badge sash (if owned), Order of the Arrow sash (if owned), green pants and/or shorts, belt, and green socks. Scouts may wear the uniform skirt, if they choose to.
 
-- \* **Sashes:** You can only wear one sash at a time. When in doubt, ask.
-- \*\* **Green pants:** We realize the official pants do not fit everyone comfortably. Instead, we ask that you find comfortable olive-green pants or shorts that approximate the official color. When in doubt, feel free to ask. Everyone loves talking about pants.
+- **Sashes:** You can only wear one sash at a time. When in doubt, ask.
+- **Green pants:** We realize the official pants do not fit everyone comfortably. Instead, we ask that you find comfortable olive-green pants or shorts that approximate the official color. When in doubt, feel free to ask. Everyone loves talking about pants.
 
 **Class B (activity uniform):** Any Troop 201 T-shirt or Council/District activities shirt, green pants, and official Scout socks.
 
