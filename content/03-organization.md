@@ -118,6 +118,9 @@ When we talk uniforms, we usually discuss two types:
 
 **Class A (dress uniform, field uniform):** An official beige Scout shirt, troop neckerchief and slide, merit badge sash\* (if owned), Order of the Arrow sash (if owned), green pants\*\* and/or shorts, belt, and green socks. Scouts may wear the uniform skirt, if they choose to.
 
+- \* **Sashes:** You can only wear one sash at a time. When in doubt, ask.
+- \*\* **Green pants:** We realize the official pants do not fit everyone comfortably. Instead, we ask that you find comfortable olive-green pants or shorts that approximate the official color. When in doubt, feel free to ask. Everyone loves talking about pants.
+
 **Class B (activity uniform):** Any Troop 201 T-shirt or Council/District activities shirt, green pants, and official Scout socks.
 
 Troop 201 requires Scouts to wear their Class A uniform shirt (but not neckerchiefs) at Troop meetings, except when announced otherwise. It is never inappropriate to wear a Class A uniform when in public.
@@ -138,6 +141,3 @@ The uniform and associated parts may be purchased at the following Scout Shops o
 | <https://scoutingphilly.org/about/scoutshop/> | <https://www.wccscouting.org/scout-shop/> | |
 
 </div>
-
-\* **Sashes:** You can only wear one sash at a time. When in doubt, ask.
-\*\* **Green pants:** We realize the official pants do not fit everyone comfortably. Instead, we ask that you find comfortable olive-green pants or shorts that approximate the official color. When in doubt, feel free to ask. Everyone loves talking about pants.
