@@ -129,7 +129,7 @@ Scouts must wear their uniform shirts to and from all outings and their full uni
 
 Troop 201 provides each Scout with a neckerchief, neckerchief slide, Scout Handbook, rank badge and badges of leadership. Each year, we typically create a new Troop Class “B” T-shirt, which is included in dues, with additional shirts available at or near cost. The Troop does not re-issue lost items.
 
-The official uniform and associated parts may be purchased at the following Scout Shops or on-line. It is also acceptable to wear secondhand uniforms in good repair. A Scout is thrifty, after all.
+The official uniform and associated parts may be purchased at the following Scout Shops or on-line. It is also acceptable to wear [secondhand uniforms in good repair](https://www.ebay.com/sch/i.html?_nkw=scout+uniform&_sacat=0). A Scout is thrifty, after all.
 
 <div class="scout-shops">
 
